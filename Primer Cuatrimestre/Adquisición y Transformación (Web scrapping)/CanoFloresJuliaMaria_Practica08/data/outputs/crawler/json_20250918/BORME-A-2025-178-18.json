@@ -1,0 +1,72 @@
+[
+    {
+        "Nombre": "PESCADERIA PEPE Y CHARO SOCIEDAD LIMITADA.",
+        "Id": "411427",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "La actividad principal de la sociedad es comercio al por menor de pescados y mariscos, siendo su código CNAE 4723, y además: 1.- Construcción, instalaciones y mantenimiento. 2.- Comercio al por mayor y al por menor. Distribución comercial. Importación y exportación. 3.- Actividades inmobiliarias",
+        "Domicilio": "AVDA ANDALUCIA, 26 Ptl.1 1º A 18327 (LACHAR)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    },
+    {
+        "Nombre": "INGENIERIA MEVA SOCIEDAD LIMITADA.",
+        "Id": "411428",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.25",
+        "Objeto social": "La prestación de servicios de diseño, suministro, instalación, mantenimiento, reparación y monitoreo de sistemas de generación de energía mediante fuentes renovables, especialmente energía solar fotovoltaica y térmica, tanto en instalaciones residenciales, comerciales, industriales",
+        "Domicilio": "C/ PLACETA RAMIREZ, 6 2º B 18009 (GRANADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    },
+    {
+        "Nombre": "OPEN FRAME SOCIEDAD LIMITADA.",
+        "Id": "411439",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "El objeto de esta Sociedad queda determinado e integrado por las actividades siguientes: ACTIVIDADES DE PROGRAMACION INFORMATICA",
+        "Domicilio": "C/ MOLINOS, 82 BAJO D 18009 (GRANADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    },
+    {
+        "Nombre": "MAJONA INVERSUR SOCIEDAD LIMITADA.",
+        "Id": "411440",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "28.08.25",
+        "Objeto social": "La adquisición, tenencia, administración, explotación, arrendamiento (excluido el arrendamiento financiero) y enajenación por cualquier titulo de toda clase de bienes inmuebles, rústicos o urbanos, así como la promoción, construcción, rehabilitación y reforma de los mismos, para su venta",
+        "Domicilio": "C/ ARTESANO MOLERO, 4- LOCAL 18004 (GRANADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    },
+    {
+        "Nombre": "MAPJ PARTNERS SOCIEDAD LIMITADA.",
+        "Id": "411441",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "10.09.25",
+        "Objeto social": "1. Construcción, instalaciones y mantenimiento.- 2.- Comercio al por mayor y al por menor. Distribución parcial. Importación y Exportación.- 3.- Actividades Inmobiliarias.- 4.- Industrias manufactureras y textiles.- 5.- Turismo, hostelería y restauración.- 6.- Prestación de servicios.-Actividades",
+        "Domicilio": "C/ ADINAMAR, 43 18008 (GRANADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    },
+    {
+        "Nombre": "SERVICIOS INTEGRALES ROMERO 2012 SOCIEDAD LIMITADA.",
+        "Id": "411442",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.09.25",
+        "Objeto social": "Actividad principal: 56.11 - Restaurantes. Otras actividades: 01.61 - Actividades de apoyo a la agricultura, 46.71 - Comercio al por mayor de vehículos de motor, 46.83 - Comercio al por mayor de madera, materiales de construcción y aparatos sanitarios",
+        "Domicilio": "C/ CRUZ, 20 18569 (MONTILLANA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    },
+    {
+        "Nombre": "AUDIOPROSENT SOCIEDAD LIMITADA.",
+        "Id": "411443",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "15.09.25",
+        "Objeto social": "Actividad principal: 86.99 - Otras actividades sanitarias n.c.o.p.. Otras actividades: 47.74 - Comercio al por menor de artículos médicos y ortopédicos. Si alguna de las actividades elegidas fuera de carácter profesional, la sociedad la ejercerá como mera intermediadora",
+        "Domicilio": "CMNO DE RONDA, 39 18004 (GRANADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GRANADA"
+    }
+]

@@ -1,0 +1,53 @@
+[
+    {
+        "Nombre": "CARPINTERIA Y DECORACION NAVAS SOCIEDAD LIMITADA.",
+        "Id": "411512",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "HUESCA"
+    },
+    {
+        "Nombre": "SUFIARK PROYECTOS SOCIEDAD LIMITADA.",
+        "Id": "411513",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.08.2504/08/2025",
+        "Objeto social": ": - Construcción de edificios residenciales. (C.N.A.E. 4101. Actividad principal). - Actividades de mampostería y albañilería. (C.N.A.E. 4391). - Fontanería, instalaciones de sistemas de calefacción y aire acondicionado. (C.N.A.E. 4322)",
+        "Domicilio": "C/ MIGUEL FLETA, 40 Esc.1 3º D 22006 (HUESCA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "HUESCA"
+    },
+    {
+        "Nombre": "BOAR AGROPECUARIA SOCIEDAD LIMITADA.",
+        "Id": "411517",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.2511/07/2025",
+        "Objeto social": "- Actividad principal: Agricultura -CNAE 0111 -. - Trabajos agrícolas y ganaderos a terceros -CNAE 0161 - 0162-",
+        "Domicilio": "C/ RESIDENCIAL ANTONIO BELTRAN, 41 22200 (SARIÑENA)",
+        "Capital": "31.500,00 Euros",
+        "Provincia": "HUESCA"
+    },
+    {
+        "Nombre": "UNITY SOCIEDAD ANONIMA.",
+        "Id": "411520",
+        "Acto legal": "Extinción",
+        "Disolución": "Otras",
+        "Provincia": "HUESCA"
+    },
+    {
+        "Nombre": "CATECHAZOS SP SOCIEDAD LIMITADA.",
+        "Id": "411521",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "23.07.2523/07/2023",
+        "Objeto social": "- Gestión y administración de la propiedad inmobiliaria",
+        "Domicilio": "C/ FINCAS, 9-FINCA CATECHAZOS 22350 (BIELSA)",
+        "Capital": "100.000,00 Euros",
+        "Provincia": "HUESCA"
+    },
+    {
+        "Nombre": "TIM BINEFAR SOCIEDAD LIMITADA.",
+        "Id": "411523",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "HUESCA"
+    }
+]

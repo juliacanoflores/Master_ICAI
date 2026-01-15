@@ -1,0 +1,42 @@
+[
+    {
+        "Nombre": "ALEZ CASTRO SL.",
+        "Id": "397430",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.07.25",
+        "Objeto social": "Servicios de hostelería y restauración",
+        "Domicilio": "PRAZA 100 3 Esc.1 2 B (OURENSE)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "OURENSE"
+    },
+    {
+        "Nombre": "CONFITERIA PASTELERIA TITAS SL.",
+        "Id": "397434",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.08.25",
+        "Objeto social": "El comercio al por menor de pan y productos de panadería, confitería y pastelería en establecimientos especializados. -CNAE número 4724-. El comercio al por menor de bebidas. -CNAE número 4725-. El comercio al por menor de otros productos alimenticios. -CNAE número 4727-",
+        "Domicilio": "C/ LISA 8 BAJO (VERIN)",
+        "Capital": "000,00 Euros",
+        "Provincia": "OURENSE"
+    },
+    {
+        "Nombre": "CASA ANDANZAS SOCIEDAD LIMITADA.",
+        "Id": "397443",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "La actividad de hostelería en establecimientos de venta de bebidas, cafeterías y demás actividades de hostelería en general",
+        "Domicilio": "LUGAR CASAL 41 - PARROQUIA DE VALONGO (CORTEGADA)",
+        "Capital": "90.000,00 Euros",
+        "Provincia": "OURENSE"
+    },
+    {
+        "Nombre": "FORESTALES DE GALICIA SOCIEDAD LIMITADA.",
+        "Id": "397446",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "Actividad principal: 0210 / Silvicultura y otras actividades forestales. Otras actividades: 0240 / Servicios de apoyo a la silvicultura",
+        "Domicilio": "ALAM LOBIOS Número0 (LOBIOS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "OURENSE"
+    }
+]

@@ -1,0 +1,49 @@
+[
+    {
+        "Nombre": "ANTA BARROS SL.",
+        "Id": "391345",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "COLATERAL ABOGADOS SLP.",
+        "Id": "391346",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "20.06.25",
+        "Objeto social": "será la prestación de servicios consistentes en el asesoramiento y defensa jurídica integral relativa a todas las ramas del derecho, incluido el asesoramiento fiscal, contable y financiero, y cualquier otra actividad relacionada con el asesoramiento jurídico",
+        "Domicilio": "PLAZA CASTILLA Y LEON, 2 ENTR. 2 49002 (ZAMORA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "YUNISHERNANDEZ CONSTRUCCIONES SL.",
+        "Id": "391350",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "20.06.25",
+        "Objeto social": "Construcción de edificios, incluido en las siguientes actividades CNAE 2025, con el código 41.0.- Otras actividades que integran el objeto social son: Actividades inmobiliarias; Actividades inmobiliarias por cuenta propia y promoción Inmobiliaria",
+        "Domicilio": "C/ DERECHA, 4 49430 (VILLAESCUSA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "HOSTELERIA BLANCAMAR SOCIEDAD LIMITADA.",
+        "Id": "391351",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.08.25",
+        "Objeto social": "Servicios de bebidas",
+        "Domicilio": "AVDA TRES CRUCES, 27 49008 (ZAMORA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "URBAN & RURAL PRIME PROPERTIES SL.",
+        "Id": "391352",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "6.08.25",
+        "Objeto social": "Alojamientos Turísticos extrahoteleros de corta estancia.- El alquiler de bienes inmuebles por cuenta propia.- Servicio de hospedaje en hoteles y moteles.- Actividades inmobiliarias por cuenta propia y promoción inmobiliaria. Otras actividades de construcción especializada.-",
+        "Domicilio": "C/ IGNACIO GAZAPO, 11 49002 (ZAMORA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    }
+]

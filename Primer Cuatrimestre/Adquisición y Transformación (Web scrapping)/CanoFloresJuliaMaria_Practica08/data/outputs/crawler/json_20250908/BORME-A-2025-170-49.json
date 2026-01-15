@@ -1,0 +1,56 @@
+[
+    {
+        "Nombre": "PALETS VILLABUENA SL.",
+        "Id": "399095",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "ARRANCA POR LO SEGAO SL.",
+        "Id": "399096",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "1 Empresa de organización, promoción, producción y distribución de espectáculos de todo tipo. 2.- Instalación y montaje de equipos eléctricos y electrónicos de imagen, iluminación y sonido. 3.- Servicios de peluquería",
+        "Domicilio": "C/ MIGUEL DELIBES, 2 (D) 49162 (PALACIOS DEL PAN)",
+        "Capital": "3.040,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "HOSTELERIA VALDEPERDICES SOCIEDAD LIMITADA.",
+        "Id": "399097",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "EL RINCON DEL COMPRADOR SL.",
+        "Id": "399105",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "26.08.25",
+        "Objeto social": "Comercio al por menor de otros productos nuevos",
+        "Domicilio": "C/ LA IGLESIA, 6 49135 (VIDAYANES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "FITBOX ZAMORA SL.",
+        "Id": "399106",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "Actividades de los centros deportivos",
+        "Domicilio": "BAJADA DE LOS TRES ARBOLES, 0 49017 (ZAMORA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "SIMUSOFT SL.",
+        "Id": "399109",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "Todas las demás actividades profesionales, científicas y técnicas n.c.o.p.. Actividades de programación informática. Otros servicios relacionados con las tecnologías de la información y la informática. Edición de otros programas informáticos. Edición de videojuegos",
+        "Domicilio": "C/ PABLO MORILLO, 10 49013 (ZAMORA)",
+        "Capital": "1.500,00 Euros",
+        "Provincia": "ZAMORA"
+    }
+]

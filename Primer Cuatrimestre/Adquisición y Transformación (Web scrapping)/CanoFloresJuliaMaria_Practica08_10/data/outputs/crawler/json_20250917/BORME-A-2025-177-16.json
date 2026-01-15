@@ -1,0 +1,39 @@
+[
+    {
+        "Nombre": "BOGOTA FOTOVOLTAICA SOCIEDAD LIMITADA.",
+        "Id": "409590",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "CUENCA"
+    },
+    {
+        "Nombre": "INVERSIONES MANCHA BAJA SOCIEDAD LIMITADA.",
+        "Id": "409597",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "27.06.25",
+        "Objeto social": "Estudio, promocion y realizacion de toda clase de obras de construcción, mejora, rehabilitacion y/o conservación, tanto de interiores como de exteriores, ya sean públicas o privadas; así como la venta y comercialización inmobiliaria",
+        "Domicilio": "C/ MOLINO, 4 16650 (MESAS (LAS))",
+        "Capital": "3.606,00 Euros",
+        "Provincia": "CUENCA"
+    },
+    {
+        "Nombre": "AGRO IRIS SL.",
+        "Id": "409598",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "Actividades de apoyo a la agricultura -servicios agrícolas-",
+        "Domicilio": "C/ MAESTRO RUPERTO LOZANO, 11 16600 (SAN CLEMENTE)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "CUENCA"
+    },
+    {
+        "Nombre": "NPX TECH SOCIEDAD LIMITADA.",
+        "Id": "409599",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "17.06.25",
+        "Objeto social": "La prestación, directa o indirecta de toda clase de servicios integrales de correos y telecomunicaciones. Actividades de programación informática.Actividades de consultoría informática. Otros servicios relacionados con las tecnologías de información y la informativa",
+        "Domicilio": "C/ MADRID, 39 1º A 16210 (CAMPILLO DE ALTOBUEY)",
+        "Capital": "10.000,00 Euros",
+        "Provincia": "CUENCA"
+    }
+]

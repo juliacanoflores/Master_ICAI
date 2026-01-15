@@ -1,0 +1,42 @@
+[
+    {
+        "Nombre": "GRANJA LA PERAL SL.",
+        "Id": "407420",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Actividades de apoyo a la agricultura. Explotación de ganado bovino para la producción de leche. Actividades de apoyo a la ganadería",
+        "Domicilio": "C/ JESUS MONZON, 47 49670 (FUENTES DE ROPEL)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "OJEAN ZAMORA SL.",
+        "Id": "407422",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.07.25",
+        "Objeto social": "El arrendamiento y compraventa de inmuebles, tanto de naturaleza urbana como rústica. La construcción, reparación y conservación de edificaciones. La promoción y edificación",
+        "Domicilio": "C/ SANTA CLARA, 5 2º-DERECHA 49003 (ZAMORA)",
+        "Capital": "1.468.000,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "AGROPECUARIA BELCAR SL.",
+        "Id": "407424",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "16.12.24",
+        "Objeto social": "Explotación de ganado bovino y búfalos, como actividad principal. Cultivo de cereales, leguminosas y semillas oleaginosas. Producción agrícola combinada con la producción ganadera",
+        "Domicilio": "C/ CASTRONUEVO, 4 49126 (VILLALBA DE LA LAMPREANA)",
+        "Capital": "100,00 Euros",
+        "Provincia": "ZAMORA"
+    },
+    {
+        "Nombre": "BURMAN GESTIONES Y SERVICIOS SOCIEDAD LIMITADA.",
+        "Id": "407425",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.10.25",
+        "Objeto social": "Otras actividades auxiliares a los servicios financieros, excepto seguros y fondos de pensiones. Compraventa de bienes inmobiliarios por cuenta propia. Otras actividades de consultoría de gestión empresarial. Cultivo de cereales, distintos de arroz, leguminosas y oleaginosas",
+        "Domicilio": "AVDA GUARDIA CIVIL, 1 49130 (MANGANESES DE LA LAMPREANA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "ZAMORA"
+    }
+]

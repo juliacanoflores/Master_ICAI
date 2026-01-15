@@ -1,0 +1,71 @@
+{
+    "C": "calle",
+    "C/": "calle",
+    "CALLE": "calle",
+    "CL": "calle",
+    "RU": "calle",
+    "RUA": "calle",
+
+    "CTRA": "carretera",
+    "CARRETERA": "carretera",
+    "CR": "carretera",
+
+    "AV": "avenida",
+    "AV.": "avenida",
+    "AVDA": "avenida",
+    "AVDA.": "avenida",
+    "AVENIDA": "avenida",
+
+    "PZA": "plaza",
+    "PZ": "plaza",
+    "PL": "plaza",
+    "PLAZA": "plaza",
+
+    "PTDA": "partida",
+
+    "bº": "barrio",
+    "Bº": "barrio",
+    "BARRIO": "barrio",
+
+    "PASEO": "paseo",
+    "PSO": "paseo",
+    "PS": "paseo",
+
+    "TRVA": "travesia",
+    "TRAVESIA": "travesia",
+
+    "PJE": "pasaje",
+    "PJ": "pasaje",
+    "PSAJE": "pasaje",
+    "PASAJE": "pasaje",
+
+    "POLIG": "polígono",
+    "POLIGONO": "polígono",
+    "POLÍGONO": "polígono",
+
+    "PARAJE": "paraje",
+
+    "URB": "urbanización",
+    "URBANIZACION": "urbanización",
+
+    "LUGAR": "lugar",
+
+    "CMNO": "camino",
+    "CAMINO": "camino",
+    "CÑADA": "canada",
+
+    "RONDA": "ronda",
+    "RD": "ronda",
+
+    "PQUE": "parque",
+    "PARQUE": "parque",
+
+    "CRTJO": "cortijo",
+
+    "BULEV": "bulevar",
+    "BULEVAR": "bulevar",
+
+    "ALDEA": "aldea",
+
+    "DS": "diseminado"
+}

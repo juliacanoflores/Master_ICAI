@@ -1,0 +1,8 @@
+          Region Density(inhabitants/km2) Population Country Population Most populous country                         Notes City Population Most populous city Metropolitan area population          Metropolitan area
+            Asia                    104.1 4641000000         1439090595                 India                           N/A        13515000   Tokyo Metropolis                     37400000         Greater Tokyo Area
+          Africa                     44.4 1340000000          211401000               Nigeria                           N/A         9500000              Cairo                     20076000              Greater Cairo
+          Europe                     73.4  747000000          146171000                Russia Approx. 110 million in Europe        13200000             Moscow                     20004000   Moscow metropolitan area
+   Latin America                     24.1  653000000          214103000                Brazil                           N/A        12252000     São Paulo City                     21650000       São Paulo Metro Area
+Northern America                     14.9  368000000          332909000         United States                           N/A         8804000      New York City                     23582649 New York metropolitan area
+         Oceania                        5   42000000           25917000             Australia                           N/A         5367000             Sydney                          N/A                        N/A
+      Antarctica                        0       4000                N/A                   N/A                           N/A            1258    McMurdo Station                          N/A                        N/A

@@ -1,0 +1,816 @@
+[
+    {
+        "Nombre": "PM WORK GROUP SL.",
+        "Id": "408113",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.06.25",
+        "Objeto social": "Actividad Principal: Agencia de viajes CNAE 7911 Otras Actividades: Actividades de agentes de seguro como agente exclusivo. Otras actividades auxiliares a seguros y fondos de pensiones como agente exclusivo. La organización y venta de los denominados \"paquetes turísticos\". La gestión y explotación,",
+        "Domicilio": "C/ AVILA 51 6º B (MOSTOLES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "STEMIA SL.",
+        "Id": "408115",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.06.25",
+        "Objeto social": "PRINCIPAL.- 6210 - Actividades de programación informática. 6220 - Actividades de consultoría informática y gestión de instalaciones informáticas. 6310- Infraestructura informática, procesamiento de datos, hosting y actividades relacionadas. 8532 - Educación secundaria profesional,",
+        "Domicilio": "PASEO DE LA CASTELLANA 43 (MADRID)",
+        "Capital": "6.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ANIMANA SL.",
+        "Id": "408123",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "20.03.25",
+        "Objeto social": "Actividades de las sociedades holding. Además tendrá las siguientes actividades: Alquiler de bienes inmobiliarios por cuenta propia; Compra venta de inmuebles; Intermediarios del comercio especializados en la venta de otros productos específicos; Intermediarios del comercio de productos diversos; Co",
+        "Domicilio": "C/ SANTA MARIA DE LOS LLANOS 2 (VILLANUEVA DEL PARDILLO)",
+        "Capital": "6.006,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "OGGI MADRID SL.",
+        "Id": "408131",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "28.08.25",
+        "Objeto social": "La sociedad tiene por objeto la importación, exportación, comercialización, distribución, compra y venta al por mayor y al por menor de toda clase de bienes, productos, artículos y mercancías, tanto en territorio nacional como en el extranjero, incluyendo, con carácter enunciativo y no limitativo",
+        "Domicilio": "C/ RIAÑO 20 - PUERTA 3 (FUENLABRADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ESOTERICA MADRID SL.",
+        "Id": "408141",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "12.08.25",
+        "Objeto social": "- Actividades de intermediación para los servicios de comidas y bebidas. - Los servicios de hostelería y restauración. La explotación, administración y gestión de negocios de hostelería, bares, cafeterías, pubs, discotecas, restaurantes, catering todas aquellas actividades encuadradas en el",
+        "Domicilio": "C/ PEZ 30 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ALOVI ASCENSORES SL.",
+        "Id": "408146",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "VALENTRA PARTNERS SL.",
+        "Id": "408151",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "Otras actividades de consultoría de gestión empresarial",
+        "Domicilio": "C/ RUBEN DARIO 20 3 BJ (BOADILLA DEL MONTE)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SERVICIOS Y PROYECTOS NOE-BE SLL.",
+        "Id": "408154",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "12.06.25",
+        "Objeto social": "Servicios de peluquería y otros tratamientos de belleza, tratamientos faciales, manicura, pedicura y maquillaje",
+        "Domicilio": "AVDA DEL GENERAL PERON 20 - LOCAL B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "LUJAN FERNANDEZ LUNA SL.",
+        "Id": "408162",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MUNDI LEGAL CONSULTING SL.",
+        "Id": "408173",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "13.08.25",
+        "Objeto social": "LA REALIZACION DE ACTIVIDADES JURISIDCAS Y OTRAS ACTIVIDADES DE CONSULTORIA DE GESTION EMPRESARIAL",
+        "Domicilio": "C/ AYALA 7 - PLANTA BAJA (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MADRID FOOTBALL ACADEMICO SL.",
+        "Id": "408177",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "AQUINO'S GLOBAL SOLUTIONS SL.",
+        "Id": "408180",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "Comercio al por mayor, no especializado, de productos alimenticios, bebidas",
+        "Domicilio": "C/ ARCO DE PONIENTE 7 3º A (MAJADAHONDA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "LABURAI VENTURES SL.",
+        "Id": "408193",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "3.09.25",
+        "Objeto social": "La Sociedad tendrá por actividad principal la adquisición, tenencia y administración de cualquier forma de acciones, participaciones o valores en el capital de otras sociedades, cualquiera que sea su naturaleza u objeto, sin invadir las actividades propias de Instituciones de Inversión Colectiva",
+        "Domicilio": "C/ ALEJANDRO DUMAS 44 - 7A (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "DEPORTE Y CONGRESOS SA.",
+        "Id": "408224",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "AMARILLO 13 PROPIEDADES E INVERSIONES SL.",
+        "Id": "408234",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.25",
+        "Objeto social": "- El estudio, promoción, construcción, asesoramiento, administración, gestión, adquisición, alquiler, venta y explotación en cualquier forma, de solares, terrenos, Conjuntos Residencias, superficies comerciales, viviendas, Urbanizaciones, edificaciones, Promociones Inmobiliarias,",
+        "Domicilio": "C/ PEDRO RICO 31 13º I (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "VIBRAMUSICA SL.",
+        "Id": "408242",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "BEAST MEAT GROUP SL.",
+        "Id": "408243",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.08.25",
+        "Objeto social": "A) ACTIVIDADES PRINCIPALES: 1. Ganadería y Producción Primaria: o La explotación de ganaderías propias de bovino, porcino, ovino, caprino, avícola y cualquier otra especie destinada al consumo humano o La cría, recría, engorde y cebo de ganado en instalaciones propias o arrendadas o La selección",
+        "Domicilio": "C/ JORGE JUAN 30 - 1º (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ESTUDIO RENOVA DECO SL.",
+        "Id": "408244",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "14.08.25",
+        "Objeto social": "43.99 Otras actividades de construcción especializada n.c.o.p. - Compraventa de bienes inmobiliarios por cuenta propia. - Alquiler de bienes inmobiliarios por cuenta propia. - Agentes de la propiedad inmobiliaria. - Gestión y administración de la propiedad inmobiliaria",
+        "Domicilio": "C/ ALHAMBRA 3 - 2º B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ALPADI SA.",
+        "Id": "408249",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "GREEN MATTER SL.",
+        "Id": "408278",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "23.07.25",
+        "Objeto social": "Comercio al por menor de flores, plantas, semillas, fertilizantes, y alimentos para animales de compañía en establecimientos especializados. Fabricación de fertilizantes y compuestos nitrogenados. Comercio al por mayor de cereales, tabaco en rama, simientes y alimentos",
+        "Domicilio": "C/ ESTEBON 2 - 1º-C (LEGANES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "UBBORA LIFESTYLE SL.",
+        "Id": "408285",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "GUITART DOMENE RELOCATION SL.",
+        "Id": "408296",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "JB BUSINESS AND OTHER ISSUES SL.",
+        "Id": "408297",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "12.09.25",
+        "Objeto social": "COMERCIO AL POR MAYOR DE TEXTILES",
+        "Domicilio": "CALLE VALENCIA Número24 4 B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MATRIAWISE SL.",
+        "Id": "408303",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.07.25",
+        "Objeto social": "La prestación de servidos de formación, divulgación, asesoramiento y acompañamiento en materia de salud integral, bienestar, hábitos saludables, salud emocional, prevención sanitaria y desarrollo personal, dirigidos a centros educativos, empresas, instituciones públicas o privadas y particulares,",
+        "Domicilio": "C/ ULISES 10 3º B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MARCHANT ENTERPRICE SL.",
+        "Id": "408304",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "Actividades de radiodifusión y distribución de audio",
+        "Domicilio": "CALLE ADOLFO PEREZ ESQUIVEL Número5 Bl. B 0 G (ROZAS DE MADRID (LAS))",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "REPARACIONES Y MANTENIMIENTO SB E HIJOS SL.",
+        "Id": "408315",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "Reparación y mantenimiento de maquinaria. - Instalación y de máquinas y equipos industriales. - Otro comercio al por menor no especializado. - Alquiler de bienes inmobiliarios por cuenta propia",
+        "Domicilio": "C/ ARGENTINA 17 - NAVE NUMERO 8 (ALCALA DE HENARES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "HOLMA ADHOC SL.",
+        "Id": "408319",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "Actividades de las agencias de viajes",
+        "Domicilio": "C/ SOTO DEL REAL NUMERO 5 PUERTA D PLANTA 2 28034 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "CARDIMEX SL.",
+        "Id": "408323",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SMART PROYECTIA SOLUCIONES INTEGRALES SL.",
+        "Id": "408325",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "Otras actividades de construcción especializada n.c.o.p",
+        "Domicilio": "C/ LAREDO NUMERO 4 28939 (ARROYOMOLINOS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "PAAB SELLERS SL.",
+        "Id": "408350",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "Actividades de servicios de intermediación para el comercio al por menor no especializado",
+        "Domicilio": "CALLE ANTONIO VICENT Número16 1 A (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "CRISOL AI SOLUTIONS SL.",
+        "Id": "408357",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "Actividades de programación informática",
+        "Domicilio": "CALLE SECTOR LITERATOS Número35 4 IZ (TRES CANTOS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "NEW WAVE VENTURES SL.",
+        "Id": "408359",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "Otro comercio al por mayor especializado n.c.o.p",
+        "Domicilio": "C/ JORGE JUAN 145 4 C (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "COMPANY ALL SWISS WATCHES SL.",
+        "Id": "408360",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "COROZAL INVERSIONES SL.",
+        "Id": "408365",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "POKE DEAL TCG SL.",
+        "Id": "408368",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "COMERCIO AL POR MENOR DE JUEGOS Y JUGUETES. COMERCIO AL POR MENOR DE OTROS PRODUCTOS NUEVOS.COMERCIO AL POR MENOR DE JUGUETERIA POR CORRESPONDENCIA O INTERNET, ORGANIZACION DE CONVENCIONES Y FERIAS. ACTIVIDADES RECREATIVAS Y DE ENTRETENIMIENTO",
+        "Domicilio": "C/ SON BONET 9 - 1º DERECHA (MADRID)",
+        "Capital": "25.500,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "INGENIERIA Y CONTROL CEYBER SOCIEDAD LIMITADA.",
+        "Id": "408376",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "BITU CORP SL.",
+        "Id": "408379",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "Actividades de programación informática",
+        "Domicilio": "CALLE BLASCO DE GARAY Número28 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MDJ CAPITAL NEXUS SL.",
+        "Id": "408383",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Alquiler de automóviles y vehículos de motor ligeros",
+        "Domicilio": "CALLE GEMINIS Número70 (PARLA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "AGUIRRE PARK SL.",
+        "Id": "408393",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": ") La adquisición, enajenación, transformación, construcción y explotación de terrenos, su urbanización, parcelación, explotación y venta; la realización por cuenta propia o de terceros de toda clase de edificaciones destinadas a viviendas y locales de negocio o a fines industriales o comerciales",
+        "Domicilio": "AVDA DE EUROPA 12 2 B (ALCOBENDAS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "LA EMBAJADA RESTAURACION SL.",
+        "Id": "408397",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "Las actividades enumeradas podrán también ser desarrolladas por la Sociedad, total o parcialmente, de modo indirecto, mediante la participación en otras sociedades con objeto análogo",
+        "Domicilio": "C/ SERRANO 118 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SERVICIOS INMOBILIARIOS KHNUM SL.",
+        "Id": "408402",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "REGAMI REAL ESTATE SL.",
+        "Id": "408404",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "ALQUILER DE VIVIENDAS, LOCALES INDUSTRIALES, Y OTROS BIENES INMUEBLES EN PROPIEDAD, O EN REGIMEN DE SUBARRIENDO. PRESTACION DE SERVICIOS RELATIVOS A LA PROPIEDAD INMOBILIARIA, ENTRE LOS QUE SE INCLUYEN INTERMEDIARIO EN LA COMPRA, VENTA O ARRENDAMIENTO DE TERRENOS, ASI COMO EN LA COMPRA, VENTA,",
+        "Domicilio": "C/ SEÑORES DE LUZON 6, BAJO B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "BAIDEKO CAPITAL MANAGEMENT SL.",
+        "Id": "408405",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "UNIFORMES Y EPIS MADRID SUR SL.",
+        "Id": "408406",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "La Sociedad tendrá por objeto o actividad social principal: el comercio al por mayor y menor de prendas de vestir y de calzado laborales, especialmente de uniformes, equipaciones, epis, prendas y calzado de trabajo, y en general de cualesquiera productos y uniformes de trabajo y de seguridad industr",
+        "Domicilio": "AVDA JUAN CARLOS I, 11, - LOCAL 13, PLANTA BAJA, (GETAFE)",
+        "Capital": "15.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ALINA Y JUAN ANTONIO SL.",
+        "Id": "408415",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "LABIB FRUTERIA SL.",
+        "Id": "408430",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "Comercio al por menor no especializado con predominio de productos alimenticios, bebidas y tabaco",
+        "Domicilio": "CALLE PARROCO JULIO MORATE Número7 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "2025LOCALBUSINESSSPAIN SL.",
+        "Id": "408436",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Sociedad dedicada a tenencia de participaciones. Se excluyen del objeto social aquellas actividades que, mediante legislación específica, son atribuidas con carácter exclusivo a personas o entidades concretas o que necesiten cumplir requisitos que la sociedad no cumpla",
+        "Domicilio": "C/ NUÑEZ DE BALBOA 7 - BAJO (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "DESARROLLOS FORTALEZA SL.",
+        "Id": "408437",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "- La construcción, adquisición y enajenación, por cualquier título legítimo, de bienes inmuebles, rusticos o urbanos, así como su administración y explotación en régimen de arrendamiento no financiero o en cualquier otro que permita el ordenamiento jurídico. - La adquisición, suscripción, asunción,",
+        "Domicilio": "C/ VELAZQUEZ 108-110 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ALLIANCE SPECIALIZED SYSTEMS SL.",
+        "Id": "408447",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "30.07.25",
+        "Objeto social": "Actividad principal: La instalación de sistemas de protección contra incendio Otras actividades: . La instalación de sistemas de equipos de seguridad industrial; . La instalación de sistemas de alarmas y sistemas de seguridad; La instalación de circuito cerrado de televisión; . La instalación de",
+        "Domicilio": "AVDA JUAN PABLO II 13 - BLOQUE 1 5A (TRES CANTOS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "NEOTERA AESTHETICS SL.",
+        "Id": "408450",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "Actividades de cuidados de belleza y otras actividades de tratamiento de belleza",
+        "Domicilio": "AVDA AMERICA Número2 3 A (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "IDECA INVEST 2024 SL.",
+        "Id": "408451",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Constituye el objeto social la compraventa y el arrendamiento de fincas rústicas y urbanas",
+        "Domicilio": "C/ FUNDICION 4-BIS - OFICINA 4, PLANTA 1ª (RIVAS-VACIAMADRID)",
+        "Capital": "76.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ESNAVAL SERVICIOS Y SUMINISTROS NAVALES SL.",
+        "Id": "408459",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "DUCTED AIR GROUP SL.",
+        "Id": "408463",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "REAVIVAL INFANTA MERCEDES SL.",
+        "Id": "408466",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "21.07.25",
+        "Objeto social": "1.- Contratación, gestión, proyección, construcción, ejecución e intermediación de toda ciase de obra pública o privada. 2.- Diseño, construcción, ejecución, explotación, gestión, administración, conservación de toda clase de infraestructuras y de obras",
+        "Domicilio": "C/ FERNANDEZ DE LA HOZ 62 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SUNFLOWER ASSETS SL.",
+        "Id": "408467",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "3.09.25",
+        "Objeto social": "Compraventa de valores mobiliarios, adquisición, tenencia, disfrute, administración y enajenación de valores mobiliarios y otros activos financieros por cuenta propia. Las actividades enumeradas podrán ser desarrolladas por la sociedad, total o parcialmente, de modo indirecto, mediante la participac",
+        "Domicilio": "C/ ESPRONCEDA 39 - ENTREPLANTA IZQUIERDA (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "DOMAL CAPITAL SL.",
+        "Id": "408472",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "3.09.25",
+        "Objeto social": "La adquisición, enajenación, gestión, administración explotación de todo tipo de bienes inmuebles",
+        "Domicilio": "C/ CASTELLO 59 - LOCAL 1 (MADRID)",
+        "Capital": "1.500,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "CRYPTO TECHFIN SL.",
+        "Id": "408474",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "M. ARPE 1915 IP SL.",
+        "Id": "408475",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "-Prestación de servicios de asesoría, gestión, administración y defensa en materia de propiedad industrial e intelectual y marketing",
+        "Domicilio": "AVDA DE ESPAÑA 36 - BLOQUE 2, 3º A (MAJADAHONDA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "D.VAS MULTICONSTRUCCIONES Y REFORMAS SL.",
+        "Id": "408478",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "- Construcción de todo tipo de edificios, ya sean residenciales o no residenciales, así como las obras de conservación, rehabilitación o mantenimiento de los mismos. - Realización de todo tipo de actividades conexas a la construcción, así como la realización de todo tipo de obras de reparación y",
+        "Domicilio": "C/ GUATEMALA 5 - 1º C (COSLADA)",
+        "Capital": "16.300,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "L2 ESTUDIO INTERIOR SL.",
+        "Id": "408482",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "23.07.25",
+        "Objeto social": "La construcción de inmuebles, directamente o por medio de contratistas, subcontratistas o destajistas, la realización de proyectos, cálculos y ensayos para la actividad de la construcción; la consolidación y preparación de terrenos, cimentación y pavimentación,",
+        "Domicilio": "C/ SEGUNDO MATA 1 2º - OFICINA 5 (POZUELO DE ALARCON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MYDAS PROPCO INVESTMENTS SL.",
+        "Id": "408491",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MEYAMEYABARS SL.",
+        "Id": "408493",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "29.08.25",
+        "Objeto social": "Servicios de bebidas",
+        "Domicilio": "C/ MARIA DE GUZMAN 37 (MADRID)",
+        "Capital": "20.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "BIDDSTONE ITG SL.",
+        "Id": "408495",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "23.07.25",
+        "Objeto social": "1. La adquisición, tenencia, disfrute y administración, dirección y gestión de títulos valores y/o acciones no sujetas a negociación y/o participaciones sociales representativas de los fondos propios de sociedades o entidades constituidas en territorio español, pudiendo realizar toda clase de inver",
+        "Domicilio": "C/ SERRANO 41 4ª (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "COREBC NAUTIC SL.",
+        "Id": "408497",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.07.25",
+        "Objeto social": "1. Prestación de servicios de charter y alquiler de embarcaciones -- con o sin tripulación-, organización de excursiones, eventos y regatas, así como gestión de amarraderos. 2. Corretaje, intermediación y asesoramiento para la compra-venta, importación y exportación de embarcaciones",
+        "Domicilio": "C/ GRAMA 61 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "JBBLUE ESPAÑA SL.",
+        "Id": "408499",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.08.25",
+        "Objeto social": "Actividad Principal; (CNAE: 4724) - Comercio al por menor de pan, productos de panadería y confitería Otras Actividades: (CNAE: 1082) - Fabricación de cacao, chocolate y productos de confitería (CNAE; 1085) - Elaboración de platos y comidas preparados (CNAE: 1083) - Elaboración de café, té e",
+        "Domicilio": "C/ AYALA 27 5 - IZQUIERDA (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "GRUPO NAEL PROYECTOS INMOBILIARIOS SL.",
+        "Id": "408500",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "Actividades inmobiliarias por cuenta propia y promoción inmobiliaria 1.- La gestión, administración, promoción, adquisición, enajenación, contratación, proyección, construcción, ejecución, arrendamiento, rehabilitación, reformas en general y, explotación en cualquier forma de solares, pisos, locales",
+        "Domicilio": "C/ PEDREZUELA NUMERO 7 F (ALCORCON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SATMEN CONSULTORES SL.",
+        "Id": "408504",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SPOT 135 SL.",
+        "Id": "408507",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "La sociedad tiene por objeto:CNAE 68.1 Actividades Inmobiliarias por cuenta propia y promoción inmobiliaria. CNAE 68.11 Compraventa de bienes inmobiliarios por cuenta propia. CNAE 68.12 Promoción Inmobiliaria CNAE 68.20 Alquiler de bienes inmobiliarios por cuenta propia. CNAE 55.20",
+        "Domicilio": "C/ DEL PARQUE 6 - URBANIZACION SANTO DOMINGO (ALGETE)",
+        "Capital": "500.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "PROYECTO 1207 SL.",
+        "Id": "408512",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.10.25",
+        "Objeto social": "81.10 / Servicios integrales a edificios e instalaciones 68.20 / Alquiler de bienes inmobiliarios por cuenta propia , 47.91 Actividades de servicios de intermediación para el comercio al por menor no especializado 41.02 / Construcción de edificios no residenciales , 41.01Construcción de edificios",
+        "Domicilio": "C/ TURQUESA 2 (GRIÑON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "GEAN CHEMICAL INDUSTRIES SL.",
+        "Id": "408515",
+        "Acto legal": "Extinción",
+        "Disolución": "Fusion",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "VITAL GLOBE SOLUTIONS SL.",
+        "Id": "408524",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "Comercio al por menor de productos de cosmética e higiene",
+        "Domicilio": "CALLE Playa Castro Urdiales Número18 (BOADILLA DEL MONTE)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SAMI CONSULTORES SL.",
+        "Id": "408525",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "PLAZAS CONFORT LIVING SL.",
+        "Id": "408526",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "Compraventa de bienes inmobiliarios por cuenta propia",
+        "Domicilio": "CALLE ALCALA Número203 4 C (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SOUZA VILLEGAS INVERSIONES SL.",
+        "Id": "408537",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.09.25",
+        "Objeto social": "Comercio al por menor no especializado con predominio de productos alimenticios, bebidas y tabaco",
+        "Domicilio": "C/ CASTROSERNA, NUMERO 6, PUERTA D, ESCALERA 7, PL (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "YAÑEZ WEAR SL.",
+        "Id": "408544",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "10.07.25",
+        "Objeto social": "El comercio al por menor de prendas de vestir y complementos de moda por internet. (Esta es la actividad principal de la sociedad, cuyo código CNAE es el número 47.91) \" - El diseño, confección, fabricación, compra, venta, importación, exportación, distribución y comercialización al por mayor",
+        "Domicilio": "C/ LOS LILOS NUMERO 4, 1º A (ALCORCON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "THE DREAM ALPINA SL.",
+        "Id": "408546",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "Comercio al por menor de prendas de vestir en establecimiento especializados",
+        "Domicilio": "C/ ABETOS 18 (ROZAS DE MADRID (LAS))",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "OBRAS MAESTRAS BP SL.",
+        "Id": "408552",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.09.25",
+        "Objeto social": "Construcción de edificios residenciales",
+        "Domicilio": "C/ SANTURCE 3 3ª D (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "AIRA REAL ESTATE DEVELOPMENTS SL.",
+        "Id": "408553",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "Promoción inmobiliaria",
+        "Domicilio": "CALLE Isaac Albéniz Número8 3 A (MAJADAHONDA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "ZERO EXPEDITIONS SL.",
+        "Id": "408559",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "Actividades de las agencias de viajes",
+        "Domicilio": "CALLE LUIGI PIRANDELLO Número13 (SAN FERNANDO DE HENARES)",
+        "Capital": "5.010,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "TALENTO EN ESCENA SL.",
+        "Id": "408562",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "Actividades de artes escénicas",
+        "Domicilio": "C/ GRIÑON Km 9 (SERRANILLOS DEL VALLE)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "DURBIN WATSON SL.",
+        "Id": "408563",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "30.08.24",
+        "Objeto social": "La prestación de servicios de consultoría informática (cnae 6202), programación informática (cnae 6201), y servicios relacionados con las tecnologías de la información y la Informática (cnae 6209). La compraventa de ordenadores, equipos periféricos y programas informáticos (cnae 47.41)",
+        "Domicilio": "C/ ANASTASIO NIETO, NUMERO 11, LOCAL 17 (COLLADO VILLALBA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SOULMADE FACTORY SL.",
+        "Id": "408564",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "46.90 / Comercio al por mayor no especializado 68.32 / Otras actividades inmobiliarias por cuenta de terceros , 68.20 / Alquiler de bienes inmobiliarios por cuenta propia , 93.29 / Actividades recreativas y de entretenimiento n.c.o.p. ,",
+        "Domicilio": "C/ CASIOPEA 28 (LEGANES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SHAYNER GLOBAL SL.",
+        "Id": "408565",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "Actividades de consultoría informática y gestión de instalaciones informáticas",
+        "Domicilio": "CALLE balandro Número39 (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "TOJO PROJECT STUDIO SL.",
+        "Id": "408569",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "9.09.25",
+        "Objeto social": "Actividades de consultoría informática y gestión de instalaciones informáticas",
+        "Domicilio": "AVDA FRANCISCO JAVIER SAENZ DE OIZA 216 4ª B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "INETUM TECH MADRID SL.",
+        "Id": "408572",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "27.08.25",
+        "Objeto social": "Los servicios relacionados con las tecnologías de la información y la informática. . Comercio al por mayor de ordenadores, equipos periféricos y programas informáticos. . Comercio al por mayor de otros productos de recuperación",
+        "Domicilio": "C/ PRINCESA 28 4º C (ALCORCON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "SINA FOOD SL.",
+        "Id": "408578",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "3.11.25",
+        "Objeto social": "Elaboración de otros productos alimenticios n.c.o.p",
+        "Domicilio": "CALLE AQUILES Número1 (VALDEMORO)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "MASCOTAFIRE SL.",
+        "Id": "408583",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "7.11.25",
+        "Objeto social": "OTRO COMERCIO AL POR MENOR NO ESPECIALIZADO. OTRO COMERCIO AL POR MAYOR ESPECIALIZADO NO COMPRENDIDOS EN OTRAS PARTES, COMERCIO AL POR MENOR DE FLORES, PLANTAS, FERTILIZANTES, ANIMALES DE COMPAÑIA Y ALIMENTOS PARA ESTOS, COMERCIO AL POR MENOR DE OTROS PRODUCTOS NUEVOS,",
+        "Domicilio": "C/ PERIANA 27 3 B (MADRID)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "MADRID"
+    },
+    {
+        "Nombre": "GRUPO DKI FOOD DELIVERY SL.",
+        "Id": "408585",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "12.08.25",
+        "Objeto social": "- Restaurantes. - Provisión de comidas preparadas para eventos. - Otros servicios de comidas. - Establecimientos de bebidas. - Prestación de servicios Profesionales Integrales en la Intermediación comercial tanto nacional como internacionales. Así como toda actividad relacionada con el comercio,",
+        "Domicilio": "C/ PUERTO DE SOMOSIERRA 25 - NAVE 30 (MOSTOLES)",
+        "Capital": "30.000,00 Euros",
+        "Provincia": "MADRID"
+    }
+]

@@ -1,0 +1,59 @@
+[
+    {
+        "Nombre": "MARU KEILAR SL EN LIQUIDACION.",
+        "Id": "414777",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "PIZZA ARTESANA 24H SL.",
+        "Id": "414779",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "La venta de alimentos, bebidas y artículos diversos a través de máquinas expendedoras",
+        "Domicilio": "C/ CARME, 2 Ptl.2B (TARREGA)",
+        "Capital": "12.000,00 Euros",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "GLORIETAS 2025 SL.",
+        "Id": "414780",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "La explotación, en régimen de propiedad o arrendamiento, de bares, cafeterías, restaurantes y demás negocios de hostelería y restauración en general.-",
+        "Domicilio": "C/ NOU, 1 BAJOS 25132 (BENAVENT DE SEGRIA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "KRYSTYNA&BOGDAN SL.",
+        "Id": "414786",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "21.08.25",
+        "Objeto social": "Aquellas actividades relacionadas con la hostelería y la restauración",
+        "Domicilio": "C/ LA CREU, 6 25170 (TORRES DE SEGRE)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "GERMANS CASTELLARNAU SL.",
+        "Id": "414789",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "27.08.25",
+        "Objeto social": "Alojamientos turísticos y otros alojamientos de corta estancia",
+        "Domicilio": "AVDA BURGAL, 1 25996 (GUINGUETA D'ANEU (LA))",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "GRANJA RENANT SL.",
+        "Id": "414790",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "20.08.25",
+        "Objeto social": "La actividad ganadera en el más amplio sentido, incluyendo la adquisición, cría, engorde, transporte, integración, transformación y comercialización de los animales y de todos sus productos, así como la salazón y fabricación de elaborados, tanto en instalaciones propias como a maquilas, principalmen",
+        "Domicilio": "CTRA DE CERVERA, KM 19 25310 (AGRAMUNT)",
+        "Capital": "6.000,00 Euros",
+        "Provincia": "LLEIDA"
+    }
+]

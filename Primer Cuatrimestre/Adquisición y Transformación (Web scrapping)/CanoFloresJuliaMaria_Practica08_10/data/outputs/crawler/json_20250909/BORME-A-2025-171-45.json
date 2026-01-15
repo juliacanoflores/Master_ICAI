@@ -1,0 +1,69 @@
+[
+    {
+        "Nombre": "TERRAZOS SAN SEBASTIAN SL.",
+        "Id": "400976",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "MATRIA CONCEPT SL.",
+        "Id": "400977",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "6.06.25",
+        "Objeto social": "La intermediación comercial de productos diversos. (Actividad principal CNAE 4791)",
+        "Domicilio": "C/ JUAN XXIII, 41-C.P. 45517 45517 (ESCALONILLA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "REDONDO LAVADO SL.",
+        "Id": "400983",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "CNAE 9531 / Reparación y mantenimiento de vehículos de motor",
+        "Domicilio": "C/ GARCIA LORCA, 14-C.P. 45200. (ILLESCAS)",
+        "Capital": "1,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "OLIASPORT PADEL SL.",
+        "Id": "400984",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.07.25",
+        "Objeto social": "CNAE 9311. Organizar e impartir clases y cursos de pádel. Alquiler de pistas e instalaciones para práctica de pádel. Organizar partidos entre particulares. Organizar torneos y eventos de padel. Comercio de material deportivo de padel. Gestión y administración de instalaciones deportivas. Y otras",
+        "Domicilio": "C/ MANZANARES, 18 (ESQUIVIAS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "GRUPO 7 VILLA EL SALVADOR SL.",
+        "Id": "400985",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "26.06.25",
+        "Objeto social": "Obras de construcción y reformas (CNAE 4342). Promoción, desarrollo, ingeniería, construcción, reformas de obra civil, mantenimiento, gestión, explotación, compraventa de equipos, distribuidores eléctricos y de energía. Compraventa, arrendamiento, promoción y administración de inmuebles. Y otras",
+        "Domicilio": "C/ RIO BULLAQUE, 17-C.P. 45007. (TOLEDO)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "ARCO UGENA 2025 SL.",
+        "Id": "400986",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.05.25",
+        "Objeto social": "CNAE 6820: Alquiler de bienes inmobiliarios. Compraventa, permuta, arrendamiento, administración, gestión y explotación de inmuebles. Promoción, parcelación, urbanización y edificación de viviendas, locales, centros comerciales, instalaciones deportivas, de ocio y recreo",
+        "Domicilio": "C/ CARDENAL CISNEROS, 25-C.P. 45200 (ILLESCAS)",
+        "Capital": "95.150,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "SCENERY3 SL.",
+        "Id": "400987",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "Las actividades de posproducción cinematográfica, de vídeo y de programas de televisión.CNAE 5912",
+        "Domicilio": "C/ SEVILLA, 35-C.P. 45960 (CHOZAS DE CANALES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "TOLEDO"
+    }
+]

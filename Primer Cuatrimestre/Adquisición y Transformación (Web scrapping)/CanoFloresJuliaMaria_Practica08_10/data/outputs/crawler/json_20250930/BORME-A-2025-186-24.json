@@ -1,0 +1,56 @@
+[
+    {
+        "Nombre": "IBAN HERMANOS SA.",
+        "Id": "425971",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "IBAN HERMANOS AUTOMOVILES LEON SL.",
+        "Id": "425972",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "TORO TORO PONFERRADA SL.",
+        "Id": "425973",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.07.25",
+        "Objeto social": "CNAE actividad principal: 5611: Restaurantes. Otras actividades: 5612: Puestos de comidas; 5621: Servicios ocasionales de catering; 5622: Servicios regulares de catering y otros servicios de comidas; 5630: Servicios de bebidas; 5640: Actividades de intermediación para los servicios de comidas",
+        "Domicilio": "AVDA DE GALICIA 281 - FUENTESNUEVAS (PONFERRADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "B.B INVESTMENTS 1957 SL.",
+        "Id": "425976",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.08.25",
+        "Objeto social": "Código CNAE de la actividad principal: 6811 Compraventa de bienes inmobiliarios por cuenta propia.- La administración, arrendamiento o venta de los inmuebles adquiridos o construidos, bien en su totalidad o por partes. - La administración y subarriendo de inmuebles arrendados para tal efecto",
+        "Domicilio": "C/ LOPE DE VEGA 9 Esc.2 7ª S (LEON)",
+        "Capital": "155.130,00 Euros",
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "INSTALACIONES ELECTRICAS AINILUC SOCIEDAD LIMITADA.",
+        "Id": "425985",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.25",
+        "Objeto social": "Código CNAE de la actividad principal: 4321: Instalaciones Eléctricas. - Las instalaciones eléctricas en general: domesticas e industriales, instalaciones de redes telegráficas, telefónicas, telefonía sin hilos y televisión, instalaciones de frío, calor y acondicionamiento de aire",
+        "Domicilio": "C/ BOBBY DEGLANE 2 8º E - EDIFICIO CUBICO B (PONFERRADA)",
+        "Capital": "32.200,00 Euros",
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "ENTRENAMIENTO PERSONAL LEON SL.",
+        "Id": "425986",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "Código CNAE actividad principal: 8551: Educación deportiva y recreativa. La promoción, desarrollo y práctica de actividades deportivas, físicas y de bienestar, mediante la organización y ejecución de entrenamientos personalizados, clases dirigidas y programas de acondicionamiento físico",
+        "Domicilio": "C/ EUGENIO DE NORA 8 1 C (SAN ANDRES DEL RABANEDO)",
+        "Capital": "3.100,00 Euros",
+        "Provincia": "LEÓN"
+    }
+]

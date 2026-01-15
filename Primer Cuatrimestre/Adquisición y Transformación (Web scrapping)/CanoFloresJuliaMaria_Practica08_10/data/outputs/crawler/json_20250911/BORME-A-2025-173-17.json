@@ -1,0 +1,96 @@
+[
+    {
+        "Nombre": "METROPOL NAUTICAS SA.",
+        "Id": "403569",
+        "Acto legal": "Extinción",
+        "Disolución": "Fusion",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "SFIZIO IMMOBLES SOCIEDAD LIMITADA.",
+        "Id": "403576",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "23.07.25",
+        "Objeto social": "Compra, venta, y arrendamiento de inmuebles. Explotación de servicios de hostelería en general. La explotación de todo tipo de negocios turísticos. El comercio al mayor y al menor de todo tipo de productos",
+        "Domicilio": "C/ PORT LLIGAT, 10 1º 8 17007 (GIRONA)",
+        "Capital": "3.010,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "AVENTURA EXPERIENCE SFG SOCIEDAD LIMITADA.",
+        "Id": "403577",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.08.25",
+        "Objeto social": "a) La prestación de servicios deportivos en general, incluida la gestión, explotación y mantenimiento de instalaciones y equipamientos deportivos, tanto propios como de terceros. b) La enseñanza, formación y perfeccionamiento deportivo en todas sus modalidades, niveles y disciplinas",
+        "Domicilio": "C/ PRESIDENT LLUIS COMPANYS, 29 17246 (SANTA CRISTINA D'ARO)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "CLUMIA STUDIO SOCIEDAD LIMITADA.",
+        "Id": "403580",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "La Sociedad tiene por objeto: Gestión y administración de espacios de trabajo culturales y coworkings. Servicios administrativos y organizativos para empresas y autónomos. Gestión y promoción de eventos relacionados con las artes visuales, escénicas y multimedia",
+        "Domicilio": "C/ FRANCESC ROGES, 13 17005 (GIRONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "RISTORANTE PIZZERIA L'ARCOBALENO SL.",
+        "Id": "403582",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "ASESORES INTEGRALES DE EMPRESAS Y PARTICULARES SOCIEDAD LIMITADA.",
+        "Id": "403588",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "Otras actividades de consultoría de gestión empresarial. Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal. Alquiler de bienes inmobiliarios por cuenta propia. Compraventa de bienes inmobiliarios por cuenta propia. Otras actividades inmobiliarias por cuenta de terceros",
+        "Domicilio": "AVDA ALP, 11 3º C 17537 (ALP)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "LA FORCA LAB SOCIEDAD LIMITADA.",
+        "Id": "403589",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Actividades de fotografía",
+        "Domicilio": "SANT ESTEVE, 4 17844 (CORNELLA DEL TERRI)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "CARNS LLOPART SOCIEDAD LIMITADA.",
+        "Id": "403590",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Actividades de apoyo a la agricultura. Explotación de ganado ovino y caprino. Actividades de apoyo a la ganadería. Otras explotaciones de ganado. Explotación de ganado bovino para la producción de leche. Comercio al por mayor de carne, productos cárnicos; pescado y productos del pescado",
+        "Domicilio": "BELLPUIG, 0 17831 (SANT MIQUEL DE CAMPMAJOR)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "RIERA RACING PARTS SOCIEDAD LIMITADA.",
+        "Id": "403592",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Comercio al por menor de vehículos de motor",
+        "Domicilio": "SANT ESTEVE, 12 17176 (VALL D'EN BAS (LA))",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "SOLIDA PROJECTS ERRU SOCIEDAD LIMITADA.",
+        "Id": "403593",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Construcción de edificios residenciales. Actividades de las agencias de colocación. Otras actividades de consultoría de gestión empresarial. Revestimiento de suelos y paredes. Fontanería, instalación de sistemas de calefacción y aire acondicionado",
+        "Domicilio": "TURO GROS, 1011 17404 (RIELLS I VIABREA)",
+        "Capital": "3.010,00 Euros",
+        "Provincia": "GIRONA"
+    }
+]

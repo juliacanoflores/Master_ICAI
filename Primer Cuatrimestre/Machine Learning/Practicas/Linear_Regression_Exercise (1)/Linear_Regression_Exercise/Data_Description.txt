@@ -1,0 +1,25 @@
+For this practice, you will need the following dataset:
+
+student_performance.csv: a dataset containing information about university students and their academic outcomes. The goal is to predict each student’s final performance score from several academic and personal characteristics.
+
+INPUT VARIABLES:
+
+    1. attendance_rate: proportion of classes attended by the student (0–1).
+
+    2. study_hours_per_week: average number of hours the student spends studying each week.
+
+    3. prior_GPA: the student’s Grade Point Average from previous semesters (scale 0–4).
+
+    4. commute_time_min: average time in minutes the student takes to commute to campus.
+
+    5. tutoring_hours: number of hours of tutoring the student receives per week.
+
+    6. took_prep_course: binary variable (0 = no, 1 = yes) indicating whether the student completed an optional preparatory course.
+
+
+OUTPUT VARIABLES:
+
+    8. final_score: final performance score (output from 0-100).
+
+Task:
+Create a regression model to predict the final performance score (y) using the input variables. Analyze the contribution of each factor and discuss which characteristics appear most relevant for explaining differences in student performance.

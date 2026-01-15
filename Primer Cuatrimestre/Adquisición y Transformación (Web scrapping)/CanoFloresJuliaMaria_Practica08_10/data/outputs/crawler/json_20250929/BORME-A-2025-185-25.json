@@ -1,0 +1,29 @@
+[
+    {
+        "Nombre": "TALLERES AL-MA SL.",
+        "Id": "424353",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "LEONURUS SL.",
+        "Id": "424367",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "15.11.25",
+        "Objeto social": "Compraventa de bienes inmobiliarios por cuenta propia. Promoción inmobiliaria. Actividades de consultoría informática y gestión de instalaciones informáticas. Alquiler de bienes inmobiliarios por cuenta propia. Otras actividades inmobiliarias por cuenta de terceros. Servicios de intermediación para",
+        "Domicilio": "ROCA LLAURADOR, 3 5º B 25003 (LLEIDA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LLEIDA"
+    },
+    {
+        "Nombre": "AZZI SIDAMON SL.",
+        "Id": "424368",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.09.25",
+        "Objeto social": "Comercio al por menor de repuestos y accesorios de vehículos de motor. Fabricación de otros componentes, piezas y accesorios para vehículos de motor. Comercio al por mayor de motocicletas, y repuestos y accesorios de motocicletas. Comercio al por mayor de vehículos de motor. Reparación y mantenimien",
+        "Domicilio": "JOAN MARAGALL, 2 25222 (SIDAMON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LLEIDA"
+    }
+]

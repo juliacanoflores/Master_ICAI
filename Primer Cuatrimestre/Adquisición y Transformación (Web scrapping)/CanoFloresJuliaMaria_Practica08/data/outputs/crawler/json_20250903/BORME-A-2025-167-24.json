@@ -1,0 +1,46 @@
+[
+    {
+        "Nombre": "PFS LEON 2008 SOCIEDAD LIMITADA.",
+        "Id": "393622",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "GRUPO HEINPERT GLOBAL SL.",
+        "Id": "393624",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "13.10.25",
+        "Objeto social": "CNAE actividad principal es el 7112: Servicios técnicos de ingeniería y otras actividades relacionadas con el asesoramiento técnico.Otras actividades: 5611. Restaurantes; 4711: Comercio al por menor no especializado con predominio de productos alimenticios, bebidas y tabaco. Sociedad mediadora",
+        "Domicilio": "C/ LAS ERAS 11 (ROBLA (LA))",
+        "Capital": "2.000,00 Euros",
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "AUTOMOVILES MORAN SL.",
+        "Id": "393625",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "EL PUEBLO LEON SL.",
+        "Id": "393627",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "14.07.25",
+        "Objeto social": "Código CNAE de la actividad principal: 5630: Establecimientos de bebidas. Explotación de establecimientos de hostelería, especialmente bares, cafeterías, cervecerías y servicios de restauración en general. La preparación y venta de bebidas y alimentos para el consumo en el establecimiento",
+        "Domicilio": "C/ EL SILENCIO 2 (LEON)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "LEÓN"
+    },
+    {
+        "Nombre": "INVERSIONES LAIZ Y GONZALEZ SL.",
+        "Id": "393629",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "Código CNAE de la actividad principal: 6421. Actividades de las sociedades holding, dirigir y gestionar la participación de la sociedad en el capital de otras entidades mediante la correspondiente organización de medios personales y materiales",
+        "Domicilio": "C/ VELAZQUEZ 1 - 2º A (LEON)",
+        "Capital": "600,00 Euros",
+        "Provincia": "LEÓN"
+    }
+]

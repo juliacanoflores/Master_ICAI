@@ -1,0 +1,53 @@
+[
+    {
+        "Nombre": "CAN BELLMAS SOCIEDAD LIMITADA.",
+        "Id": "413045",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "30.07.25",
+        "Objeto social": "La Societat tindra per objecte: Els serveis d hoteleria i hostatge en general, allotjaments turístics i altres allotjaments de curta estancia. Els serveis de bar i restauració. El CNAE de la societat sera 5520 - Allotjaments turístics i altes allotjaments de curta estancia",
+        "Domicilio": "C/ PRINCEP, 1 17470 (SANT PERE PESCADOR)",
+        "Capital": "4.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "ELS APARTAMENTS DEL BOSC SL.",
+        "Id": "413046",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "12.08.25",
+        "Objeto social": "Alquiler de todo tipo de apartamentos. alojamientos turísticos y turismo rural. Promoción, edificación, construcción, rehabilitación, pequeñas obras, obra pública, compra, venta, permuta y arrendamiento de cualquier tipo de inmueble. así como el alquiler, salvo el financiero (leasing) de cualquier t",
+        "Domicilio": "CTRA DE PUIGCERD., 28 17534 (RIBES DE FRESER)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "IMMOBLES I INVERSIONS AMAR SOCIEDAD LIMITADA.",
+        "Id": "413047",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.05.25",
+        "Objeto social": "Actividades inmobiliarias por cuenta propia y promoción inmobiliaria, alquiler de bienes inmuebles, 68.20",
+        "Domicilio": "C/-TR CAN CASICA, 3 17481 (SANT JULIA DE RAMIS)",
+        "Capital": "121.824,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "EDIFICACIONES EN RENTA SOCIEDAD ANONIMA.",
+        "Id": "413054",
+        "Acto legal": "Extinción",
+        "Disolución": "Fusion",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "IDEAM CONATUS SL.",
+        "Id": "413056",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "NAUS L'EMPALME SA.",
+        "Id": "413062",
+        "Acto legal": "Extinción",
+        "Disolución": "Fusion",
+        "Provincia": "GIRONA"
+    }
+]

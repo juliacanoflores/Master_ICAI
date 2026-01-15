@@ -1,0 +1,629 @@
+[
+    {
+        "Nombre": "DEX AUTOMATIZACION S.L.",
+        "Id": "404755",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 2899 / FABRICACION DE OTRA MAQUINARIA PARA USOS ESPECIFICOS N.C.O.P.. OTRAS ACTIVIDADES: 4102 / CONSTRUCCION DE EDIFICIOS NO RESIDENCIALES. 4324 / OTRAS INSTALACIONES EN OBRAS DE CONSTRUCCION. ETC",
+        "Domicilio": "CL SOL I PADRIS NUM.107 P.5 PTA.3 (SABADELL)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "JCSOCIETY S.L.",
+        "Id": "404756",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 5611 / RESTAURANTES",
+        "Domicilio": "CL DE LA VILA JOIOSA NUM.14 P.0 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "LOOK & SOUL S.L.",
+        "Id": "404757",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 9622 / ACTIVIDADES DE CUIDADOS DE BELLEZA Y OTRAS ACTIVIDADES DE TRATAMIENTO DE BELLEZA. OTRAS ACTIVIDADES: 7311 / ACTIVIDADES DE LAS AGENCIAS DE PUBLICIDAD. 4775 / COMERCIO AL POR MENOR DE PRODUCTOS. ETC",
+        "Domicilio": "CL ROSSELLO NUM.235 ESC.EN PTA.2 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "P DE PAELLA S.L.",
+        "Id": "404758",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 5611 / RESTAURANTES",
+        "Domicilio": "CL REC COMTAL 7 BIS (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "LEXTERRA EXTRANJERIA S.L.",
+        "Id": "404759",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "15.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 8299 / OTRAS ACTIVIDADES DE APOYO A LAS EMPRESAS N.C.O.P.. OTRAS ACTIVIDADES: 6910 / ACTIVIDADES JURIDICAS",
+        "Domicilio": "CL CALANDRIES NUM.19 P.6 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "PACIFIC OS HOLDINGS S.L.",
+        "Id": "404760",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.10.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6421 / ACTIVIDADES DE SOCIEDADES HOLDING. OTRAS ACTIVIDADES: 8240 / ACTIVIDADES DE INTERMEDIACION PARA SERVICIOS DE APOYO A LAS EMPRESAS N.C.O.P.. 6811 / COMPRAVENTA DE BIENES INMOBILIARIOS POR CUENT. ETC",
+        "Domicilio": "CL SEPTIMANIA NUM.55 P.1 PTA.2 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BIOGLOW PROYECT S.L.",
+        "Id": "404761",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "29.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4791 / ACTIVIDADES DE SERVICIOS DE INTERMEDIACION PARA EL COMERCIO AL POR MENOR NO ESPECIALIZADO. ETC",
+        "Domicilio": "CL INDUSTRIA NUM.131 P.3 PTA.2 (BADALONA)",
+        "Capital": "2.500,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BEYOND REALITY AR TECHNOLOGIES S.L.",
+        "Id": "404762",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 2620 / FABRICACION DE ORDENADORES Y EQUIPOS PERIFERICOS. OTRAS ACTIVIDADES: 4740 / COMERCIO AL POR MENOR DE EQUIPOS PARA LAS TECNOLOGIAS DE LA INFORMACION Y LAS COMUNICACIONES. ETC",
+        "Domicilio": "CL VIELLA NUM.14 (RUBI)",
+        "Capital": "4.500,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "HEZAR UMAR HAYAT S.L.",
+        "Id": "404763",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4101 / CONSTRUCCION DE EDIFICIOS RESIDENCIALES. OTRAS ACTIVIDADES: 9621 / PELUQUERIAS Y BARBERIAS. 5611 / RESTAURANTES. 4711 / COMERCIO AL POR MENOR NO ESPECIALIZADO CON PREDOMINIO DE PRODUCTOS ETC",
+        "Domicilio": "CL BARO NUM.2 P.2 PTA.3 (SANTA COLOMA DE GRAMANET)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CONSTRUCCIONES ORIGINALES PERSONALIZADAS KOGARASHI S.L.",
+        "Id": "404764",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6812 / PROMOCION INMOBILIARIA. OTRAS ACTIVIDADES: 6832 / OTRAS ACTIVIDADES INMOBILIARIAS POR CUENTA DE TERCEROS. 6820 / ALQUILER DE BIENES INMOBILIARIOS POR CUENTA PROPIA. ETC",
+        "Domicilio": "CL DOCTOR TRUETA NUM.183 P.1 PTA.4 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "RIYANRAK S.L.",
+        "Id": "404765",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 5611 / RESTAURANTES",
+        "Domicilio": "CL SANT VALENTI NUM.37 P.3 PTA.2 (MATARO)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "WILD ESTATE S.L.",
+        "Id": "404766",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4618 / ACTIVIDADES DE INTERMEDIARIOS DEL COMERCIO AL POR MAYOR DE OTROS PRODUCTOS ESPECIFICOS",
+        "Domicilio": "CL AIGUES DEL LLOBREGAT NUM.52 (HOSPITALET DE LLOBREGAT (L')",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "APUNOVA LABS S.L.",
+        "Id": "404767",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6220 / ACTIVIDADES DE CONSULTORIA INFORMATICA Y GESTION DE INSTALACIONES INFORMATICAS",
+        "Domicilio": "CL APRESTADORA NUM.96 P.0 PTA.4 (HOSPITALET DE LLOBREGAT (L')",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TETELESTAI S.L.",
+        "Id": "404768",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL:4772/COMERCIO AL POR MENOR DE CALZADO Y ARTICULOS DE CUERO. OTRAS ACTIVIDADES: 4781/COMERCIO AL POR MENOR DE VEHICULOS DE MOTOR. 4751 / COMERCIO AL POR MENOR DE TEXTILES. ETC",
+        "Domicilio": "CL EGARA 178 BIS (TERRASSA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ENGITEAM S.L.",
+        "Id": "404769",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 7112 / SERVICIOS TECNICOS DE INGENIERIA Y OTRAS ACTIVIDADES RELACIONADAS CON EL ASESORAMIENTO TECNICO. OTRAS ACTIVIDADES: 4711 / COMERCIO AL POR MENOR NO ESPECIALIZADO CON PREDOMINIO DE PRODUCTOS ETC",
+        "Domicilio": "CL GUIFRE EL PELOS NUM.51 (MANRESA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "QUORIX VENTURES S.L.",
+        "Id": "404771",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 7020 / OTRAS ACTIVIDADES DE CONSULTORIA DE GESTION EMPRESARIAL. OTRAS ACTIVIDADES: 7311 / ACTIVIDADES DE LAS AGENCIAS DE PUBLICIDAD. 8299 / OTRAS ACTIVIDADES DE APOYO A LAS EMPRESAS N.C.O.P",
+        "Domicilio": "CL FONT DELS ARCS NUM.8 (SANTA PERPETUA DE MOGODA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "GROUPO AKRAM 62 S.L.",
+        "Id": "404772",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4321 / INSTALACIONES ELECTRICAS. OTRAS ACTIVIDADES: 4101 / CONSTRUCCION DE EDIFICIOS RESIDENCIALES. 4334 / PINTURA Y ACRISTALAMIENTO. 4322 / FONTANERIA, INSTALACION DE SISTEMAS DE CALEFACCION Y AIRE . ETC",
+        "Domicilio": "CL JUAN VALERA NUM.186 P.3 PTA.3 (SANTA COLOMA DE GRAMANET)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "FZM ENERGY ADVISORS GROUP S.L.",
+        "Id": "404773",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4791 / ACTIVIDADES DE SERVICIOS DE INTERMEDIACION PARA EL COMERCIO AL POR MENOR NO ESPECIALIZADO. OTRAS ACTIVIDADES: 4792 / ACTIVIDADES DE SERVICIOS DE INTERMEDIACION.ETC",
+        "Domicilio": "CR BV 1274, NUM. 0 (TERRASSA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SOLUCION TECNOLOGICA 2025 S.L.",
+        "Id": "404774",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "6.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6190 / OTRAS ACTIVIDADES DE TELECOMUNICACIONES. OTRAS ACTIVIDADES: 4754 / COMERCIO AL POR MENOR DE APARATOS ELECTRODOMESTICOS. 6110 / ACTIVIDADES DE TELECOMUNICACIONES POR CABLE, INALAMBRICAS ETC",
+        "Domicilio": "CL VIOLANT D'HONGRIA NUM.172 P.1 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BERUF1988 S.L.",
+        "Id": "404775",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4334 / PINTURA Y ACRISTALAMIENTO",
+        "Domicilio": "CL SANT PAU NUM.2 ESC.A PTA.2 (LLAGOSTA (LA))",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ALIVIVA S.L.",
+        "Id": "404776",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 8210 / ACTIVIDADES ADMINISTRATIVAS Y AUXILIARES DE OFICINA. OTRAS ACTIVIDADES: 8240 / ACTIVIDADES DE INTERMEDIACION PARA SERVICIOS DE APOYO A LAS EMPRESAS N.C.O.P.. 7820 ETC",
+        "Domicilio": "CL LEPANTO NUM.270 (BARCELONA)",
+        "Capital": "3.005,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SALFIR MARTOUB S.L.",
+        "Id": "404777",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4335 / OTRO ACABADO DE EDIFICIOS",
+        "Domicilio": "CL FORN NUM.4 P.1 PTA.2 (OLVAN)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "AUTOESCUELA TECNOS S.L.",
+        "Id": "404778",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "PRICIPAL EL CNAE 8553 / IAE 933.1 ENSEÑANZA DE CONDUCCION DE VEHICULOS A MOTOR Y CICLOMOTORES, INCLUYENDO FORMACION TEORICA Y PRACTICA PARA LA OBTENCIO DE PERMISOS Y LICENCIAS DE CONDUCCION DE CUALQUIER CLASE. ETC",
+        "Domicilio": "AV AMERICA NUM.47 (MATARO)",
+        "Capital": "39.800,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "NEXUS LOGISTICS INTELLIGENT S.L.",
+        "Id": "404779",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4941 / TRANSPORTE DE MERCANCIAS POR CARRETERA. OTRAS ACTIVIDADES: 4725 / COMERCIO AL POR MENOR DE BEBIDAS. 5611 / RESTAURANTES. 4721 / COMERCIO AL POR MENOR DE FRUTAS Y VERDURAS, ETC",
+        "Domicilio": "CL SOTS TINENT NAVARRO NUM.26 P.3 PTA.2 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BAICONSTAR S.L.",
+        "Id": "404780",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: LA EJECUCION DE TODO TIPO DE OBRAS DE INGENIERIA CIVIL, INCLUYENDO, SIN CARACTER LIMITATIVO, LA CONSTRUCCION,REPARACION, CONSERVACION Y MANTENIMIENTO DE INFRAESTRUCTURAS PUBLICAS O PRIVADAS, ETC",
+        "Domicilio": "CL COLOM NUM.286 P.2 PTA.2 (TERRASSA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SERVICIOS SBT SOCIETY S.L.",
+        "Id": "404781",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "LA EXPLOTACION, ADMINISTRACION Y GESTION DE RESTAURANTES, BARES (INCLUIDOS BARES DE TERRAZAS Y AL AIRE LIBRE), TABERNAS, CAFETERIAS, CERVECERIAS Y TODAS AQUELLAS ACTIVIDADES ENCUADRADAS EN EL RAMO DE LA HOSTELERIA, ETC",
+        "Domicilio": "CL ENRIQUE GRANADOS, NUM. 108, BAJOS, LOCAL (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BLUE BRIDGE SCHOOL S.L.",
+        "Id": "404789",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "21.08.25",
+        "Objeto social": "LA REALIZACION DE CUALQUIER ACTIVIDAD ENCAMINADA DIRECTAMENTE A LA ENSEÑANZA Y APRENDIZAJE DE IDIOMAS EXTRANJEROS, MEDIANTE ESTABLECIMIENTO DE ACADEMIAS, O BIEN A TRAVES DE CLASES PARTICULARES,ETC",
+        "Domicilio": "PS 22 DE JULIOL NUM.451 (TERRASSA)",
+        "Capital": "6.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BLOSSOM PSICOLOGIA I NUTRICIO S.L.",
+        "Id": "404792",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.25",
+        "Objeto social": "PSICOLOGIA SANITARIA. CNAE DE LA ACTIVIDAD PRINCIPAL 8693. TERAPIA DE GRUPO DE PSICOLOGIA Y NUTRICION. NUTRICION. PSIQUIATRIA. LOGOPEDIA. NEUROLOGIA. TALLERES FORMATIVOS DE PSICOLOGIA Y NUTRICION. DOCENCIA DE PSICOLOGIA, ETC",
+        "Domicilio": "CL EMILIA GUARDIA I ARBUSI NUM.8 P.1 PTA.1 (SANT JUST DESVERN)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MARC MIRO STUDIO S.L.",
+        "Id": "404806",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.07.25",
+        "Objeto social": "COMO ACTIVIDAD PRINCIPAL, ACTIVIDADES DE PRODUCCION CINEMATOGRAFICA Y DE VIDEO. CNAE NUMERO 5915",
+        "Domicilio": "CL PUJADES, NUM. 77-79 P.8 PTA.5 (BARCELONA)",
+        "Capital": "3.477,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "COLECTIVAS LACUEVA S.L.",
+        "Id": "404807",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "21.08.25",
+        "Objeto social": "LA COLECCION DE PROTECCIONES COLECTIVAS EN OBRAS DE CONSTRUCCION",
+        "Domicilio": "CL LA SELVA NUM.6 (SANT ANDREU DE LLAVANERES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ANESTESIA ACADEMY S.L.",
+        "Id": "404808",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "6.08.25",
+        "Objeto social": "LA ORGANIZACION, DESARROLLO, GESTION E IMPARTICION DE CURSOS, SEMINARIOS, TALLERES, CONFERENCIAS Y CUALQUIER OTRA ACTIVIDAD FORMATIVA, PRESENCIAL U ONLINE, DIRIGIDA A PROFESIONALES, ESTUDIANTES O PUBLICO EN GENERAL, ETC",
+        "Domicilio": "AV PLA DEL VENT, NUM. 12D, CASA (SANT JOAN DESPI)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "F&I CAPITAL ESTRATEGICO S.L.",
+        "Id": "404809",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.08.25",
+        "Objeto social": "LA PRESTACION DE SERVICIOS DE CONSULTORIA ESTRATEGICA, COMERCIAL Y DE NEGOCIO A EMPRESAS Y PARTICULARES, TANTO A NIVEL NACIONAL COMO INTERNACIONAL. CNAE 2009, 7022. CNAE 2025, 7020.ETC",
+        "Domicilio": "CL JAUME BALMES NUM.27 (TONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "OLEAVITA S.L.",
+        "Id": "404810",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "7.08.25",
+        "Objeto social": "COMERCIO AL POR MAYOR, NO ESPECIALIZADO, DE PRODUCTOS ALIMENTICIOS Y BEBIDAS, E IMPORTACION Y EXPORTACION DE PRODUCTOS ALIMENTICIOS",
+        "Domicilio": "CL COLL NUM.59 P.2 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ELEGANCIA DE TRUFAS S.L.",
+        "Id": "404811",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.08.25",
+        "Objeto social": "LA COMERCIALIZACION, EXPORTACION E IMPORTACION DE TODO GENERO DE PRODUCTOS ALIMENTICIOS, Y EN PARTICULAR TRUFAS Y CAVIAR",
+        "Domicilio": "CL LEPANT NUM.270 P.BJ (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ALUMINIOS Y METALES REALCE S.L.",
+        "Id": "404812",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.07.25",
+        "Objeto social": "FABRICACION DE CARPINTERIA METALICA. LA FABRICACION DE PUERTAS, VENTANAS Y SUS MARCOS, CIERRES, PORTALES, ETC. METALICOS. LA FABRICACION DE TABIQUES METALICOS PARA SU INSTALACION SOBRE SUELOS. ETC",
+        "Domicilio": "CL SANT AGUSTI, 2, LOCAL 2 (BADALONA)",
+        "Capital": "3.500,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "Q WASH MATARO S.L.",
+        "Id": "404813",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.08.25",
+        "Objeto social": "REPARACION Y MANTENIMIENTO DE VEHICULOS DE MOTOR",
+        "Domicilio": "CL ENRIC BORRAS NUM.1 (PREMIA DE MAR)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "VIA NEGOCI 2025 S.L.",
+        "Id": "404814",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.08.25",
+        "Objeto social": "LA ACTIVIDAD DE AGENTE COMERCIAL, ENCARGADO DE PROMOVER, NEGOCIAR O CONCRETAR LAS OPERACIONES MERCANTILES EN NOMBRE Y POR CUENTA DE UNA O VARIAS EMPRESAS, MEDIANTE UNA RETRIBUCION Y EN UNA ZONA DETERMINADA. ETC",
+        "Domicilio": "CL CAN MEXIC, SIN NUMERO (FONOLLOSA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "PG3 INTEGRACIO D'INSTAL-LACIONS S.L.",
+        "Id": "404815",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "LAS ACTIVIDADES RELACIONADAS CON INSTALACIONES ELECTRICAS EN GENERAL. INSTALACION DE REDES TELEGRAFICAS, TELEFONICAS, TELEFONIA SIN HILOS Y TELEVISION. INSTALACIONES DE SISTEMAS DE BALIZACION DE PUERTOS Y AEROPUERTOS. ETC",
+        "Domicilio": "CL MOSSEN JAUME BUSQUET NUM.53 (HOSPITALET DE LLOBREGAT (L')",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CORREDURIA GIL POSSAMAI S.L.",
+        "Id": "404817",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "28.07.25",
+        "Objeto social": "LA ACTIVIDAD PRINCIPAL ES LA DISTRIBUCION DE SEGUROS COMO CORREDURIA DE SEGUROS CON SOMETIMIENTO A LA LEGISLACION ESPECIFICA DE DISTRIBUCION DE SEGUROS PRIVADOS PARA LA PROMOCION Y ASESORAMIENTO PREPARATORIO, ETC",
+        "Domicilio": "CL SANT JOAN DE MALTA, 102, LOCAL 7, SANT MARTI (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MAINOS AGENCY SOLUTIONS S.L.",
+        "Id": "404827",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "DIL MURAD S.L.",
+        "Id": "404849",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "2.07.25",
+        "Objeto social": "EL COMERCIO AL POR MENOR NO ESPECIALIZADO CON PREDOMINIO DE PRODUCTOS ALIMENTICIOS, BEBIDAS Y TABACO, CNAE 4711",
+        "Domicilio": "CL INDUSTRIA NUM.44 P.2 PTA.2 (VILANOVA DEL CAMI)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ZEIT DENTAL S.L.P.",
+        "Id": "404850",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "EL EJERCICIO EN COMUN DE LA ACTIVIDAD PROFESIONAL DE ODONTOLOGIA",
+        "Domicilio": "CL SEBASTIAN GARRIGA NUM.1 (CERDANYOLA DEL VALLES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "AUTOSBADAR S.L.",
+        "Id": "404851",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "HOSTELERIA Y RESTAURACION. REPARACION DE VEHICULOS A MOTOR. PELUQUERIA Y ESTETICA. TRANSPORTE NACIONAL E INTERNACIONAL DE MERCANCIAS POR CARRETERA. EL CODIGO CNAE DE LA ACTIVIDAD PRINCIPAL ES EL NUMERO 5611 - RESTAURANTES",
+        "Domicilio": "CL ALELLA NUM.1 P.2 PTA.2 (SANTA COLOMA DE GRAMANET)",
+        "Capital": "8.660,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SILKEN GESTION ASOCIADOS S.L.",
+        "Id": "404852",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "12.08.25",
+        "Objeto social": "TENENCIA E INVERSION DE ACTIVOS FINANCIEROS, OBLIGACIONES, ACCIONES, PARTICIPACIONES DE OTRAS COMPAÑIAS, ASI COMO LA COMPRA, VENTA, ARRENDAMIENTO Y GRAVAMEN, EN CUALQUIERA DE SUS FORMAS, DE VALORES, ETC",
+        "Domicilio": "CL PUIGSACALM 9 (LES ROQUETES) (SANT PERE DE RIBES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "WBK SOLUCIONES INTEGRALES S.L.",
+        "Id": "404853",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.08.25",
+        "Objeto social": "ACABADOS DE EDIFICIOS, REVOCAMIENTO, INSTALACION DE CARPINTERIA, REVESTIMIENTO DE SUELOS Y PAREDES, PINTURA Y ACRISTALAMIENTO Y OTROS ACABADOS DE EDIFICIOS",
+        "Domicilio": "CL FLUVIA NUM.286 P.4 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SUBETE AL TRAAM S.L.",
+        "Id": "404854",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "LA PRESTACION DE SERVICIOS DE INTERMEDIACION Y GESTION EN TRAMITES DE EXTRANJERIA, A TRAVES DE MEDIOS TELEMATICOS",
+        "Domicilio": "CL PELAI NUM.50 P.3 PTA.2 (BARCELONA)",
+        "Capital": "14.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "LEVEL FORTY TWO S.L.",
+        "Id": "404855",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "15.07.25",
+        "Objeto social": "LA REALIZACION DE TODA CLASE DE OBRAS DE CONSTRUCCION DE EDIFICIOS, POR CUENTA PROPIA O DE TERCEROS; LA COMPRA, VENTA, EXPLOTACION, ALQUILER, PARCELACION Y URBANIZACION DE SOLARES, ETC",
+        "Domicilio": "CL FALCIOT NUM.5 (LLINARS DEL VALLES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "O&J EUROPE BUSINESS CORPORATION S.L.",
+        "Id": "404856",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "6.08.25",
+        "Objeto social": "LA FABRICACION DE VEHICULOS DE MOTOR Y COMPONENTES PARA EL SECTOR DE LA AUTOMOCION; LA IMPORTACION Y EXPORTACION DE VEHICULOS; LA VENTA DE VEHICULOS (AL POR MEYOR Y AL POR MENOR) Y EL SERVICIO DE POSTVENTA, ETC",
+        "Domicilio": "PQ EMPRESARIAL ARBORETUM, AV.DE LA FAMA NUM.1 (CORNELLA DE LLOBREGAT)",
+        "Capital": "1.000.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "GRUP CM MOLAS S.L.",
+        "Id": "404857",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "21.08.25",
+        "Objeto social": "TENENCIA Y PROPIEDAD DE PARTICIPACIONES DOMINANTE DE UN GRUPO DE SOCIEDADES FILIALES, CUYA ACTIVIDAD PRINCIPAL ES LA PROPIEDAD DEL GRUPO CNAE 6420. LA PRESTACION DE SERVICIOS DE CONSULTORIA ASESORIA ETC",
+        "Domicilio": "CL CAMI DE LA ROVIRA, 39, POL.IND. LA TEULERIA (SORA)",
+        "Capital": "4.858.025,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TRISOL TURISTIC S.L.",
+        "Id": "404858",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "21.08.25",
+        "Objeto social": "LA EXPLOTACION DE ESTABLECIMIENTOS DE HOSTELERIA Y SERVICIOS DE HOSPEDAJE. LA EXPLOTACION DE BARES, RESTAURANTES Y CAFETERIAS. LA EXPLOTACION DE NEGOCIOS Y PARA ELLO PODRA ARRENDAR, ADQUIRIR Y CONSTRUIR LOS INMUEBLES ETC",
+        "Domicilio": "AV TARRAGONA Num.43 ESC. P.2 PTA.2 (MALGRAT DE MAR)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MONEC BARCELONA 2026 S.L.",
+        "Id": "404860",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.06.25",
+        "Objeto social": "LA PROMOCION, CONSTRUCCION, REHABILITACION, REFORMAS, COMPRA, VENTA Y COMERCIALIZACION DE TODO TIPO DE PISOS, VIVIENDAS, EDIFICACIONES Y TERRENOS, ETC",
+        "Domicilio": "CL TORRENT DE L'OLLA NUM.152 P.3 PTA.2 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "KINETIK ADVISORS S.L.",
+        "Id": "404861",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "24.07.25",
+        "Objeto social": "LA REALIZACION DE TODA CLASE DE OPERACIONES REALIZADAS CON LA ADQUISICION, TENENCIA, ADMINISTRACION, GESTION Y ENAJENACION DE VALORES MOBILIARIOS, TANTO PUBLICOS COMO PRIVADOS, NACIONALES O EXTRANJEROS, ETC",
+        "Domicilio": "PS DE GRACIA NUM.21 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "EQUICAP NEW TECHNOLOGIES S.L.",
+        "Id": "404862",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "29.07.25",
+        "Objeto social": "LA CREACION, GESTION, MANTENIMIENTO, PROMOCION Y COMERCIALIZACION DE UNA PLATAFORMA DIGITAL CUYA ACTIVIDAD SE CENTRE EN EL DESARROLLO Y/O VENTA DE PRODUCTOS O SERVICIOS ENFOCADOS A INTEGRAR DENTRO DE LAS EMPRESAS, ETC",
+        "Domicilio": "PZ PAU VILA NUM. 1 P. 1 SECTOR AD OFICINA 1AD (BARCELONA)",
+        "Capital": "20.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "LOOKERO HUB S.L.",
+        "Id": "404863",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "10.07.25",
+        "Objeto social": "LA INVERSION, ADQUISICION Y TENENCIA, SIEMPRE POR CUENTA PROPIA, DE ACTIVOS FINANCIEROS, OBLIGACIONES, ACCIONES Y PARTICIPACIONES DE OTRAS SOCIEDADES, ETC",
+        "Domicilio": "PS DE GRACIA, 19, PLANTA BAJA (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SOFTNGEEKS S.L.",
+        "Id": "404864",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "30.07.25",
+        "Objeto social": "DISEÑO, DESARROLLO, EXPLOTACION, COMERCIALIZACION Y MANTENIMIENTO DE SOFTWARE, PLATAFORMAS DIGITALES Y APLICACIONES TECNOLOGICAS, INCLUYENDO SOLUCIONES BASADAS EN TECNOLOGIAS NO-CODE, INTELIGENCIA ARTIFICIAL, ETC",
+        "Domicilio": "CL JULIVERT NUM.7 (CASTELLDEFELS)",
+        "Capital": "75.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "AURA SMART S.L.",
+        "Id": "404865",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "20.08.25",
+        "Objeto social": "CONSTRUCCION Y REHABILITACION DE TODO TIPO DE INMUEBLES. CONSTRUCCION AL POR MAYOR Y AL POR MENOR. ACTIVIDADES INMOBILIARIAS. TURISMO, HOSTELERIA Y RESTAURACION. INTERMEDIARIOS DEL COMERCIO DE PRODUCTOS DIVERSOS. ETC",
+        "Domicilio": "CL JOSEP TARRADELLAS, NUM. 1, BAJOS 1 (SANT JOAN DESPI)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TRAVEL SHIZUKANI S.L.",
+        "Id": "404866",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "26.08.25",
+        "Objeto social": "LA COMPRAVENTA, IMPORTACION, EXPORTACION, DISTRIBUCION, COMERCIALIZACION AL POR MAYOR Y AL POR MENOR, TANTO PRESENCIAL COMO A TRAVES DE MEDIOS ELECTRONICOS O TELEMATICOS, DE ELECTRODOMESTICOS, TELEFONOS MOVILES, ETC",
+        "Domicilio": "CL BALMES NUM.76 P.4 PTA.1 (BARCELONA)",
+        "Capital": "1.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "EURO DABALASH CUIDADO PROFESIONAL S.L.",
+        "Id": "404867",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "24.07.25",
+        "Objeto social": "LA IMPORTACION, COMERCIALIZACION Y DISTRIBUCION DE COSMETICOS. CNAE 4645 COMERCIO AL POR MAYOR DE PRODUCTOS DE PERFUMERIA Y COSMETICA",
+        "Domicilio": "CL PI NUM.72 (SANT PERE DE VILAMAJOR)",
+        "Capital": "26.496,13 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "DOCSEL S.L.",
+        "Id": "404869",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.08.25",
+        "Objeto social": "ADQUISICION, SUSCRIPCION, TENENCIA, DISFRUTE, ADMINISTRACION, GESTION, GRAVAMEN Y ENAJENACION POR CUENTA PROPIA, DE CUALESQUIERA ACTIVOS FINANCIEROS, VALORES MOBILIARIOS, INCLUIDOS FONDOS DE INVERSION, OBLIGACIONES, BONOS,ETC",
+        "Domicilio": "CL SANTA TECLA NUM.10 (RODA DE TER)",
+        "Capital": "50.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "W&W 1980S S.L.",
+        "Id": "404871",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "29.07.25",
+        "Objeto social": "LA ADQUISICION, TENENCIA, ADMINISTRACION, ARRENDAMIENTO -EXCLUIDO EL ARRENDAMIENTO FINANCIERO ACTIVO- Y ENAJENACION POR CUENTA PROPIA DE BIENES INMUEBLES DE NATURALEZA URBANO O RUSTICA, ETC",
+        "Domicilio": "CL CATALUNYA NUM.20 (ALELLA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "VULCANO CULTURE S.L.",
+        "Id": "404872",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "LA EXPLOTACION DE RESTAURANTES Y PUESTOS DE COMIDA",
+        "Domicilio": "AV PAU CASALS, NUM. 7-11, PISO 5, PUERTA 3 (HOSPITALET DE LLOBREGAT (L')",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BRISAMAR GIRONA S.L.",
+        "Id": "404885",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "13.08.25",
+        "Objeto social": "LA REALIZACION DE ACTIVIDADES DE ARRENDAMIENTO DE BIENES INMUEBLES DE CARACTER RESIDENCIAL, LA CONSTRUCCION DE EDIFICACIONES DE BAJA ALTURA Y LA COMPRAVENTA DE BIENES INMUEBLES",
+        "Domicilio": "CL FREIXA NUM.6 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CARIC SAFO S.L.",
+        "Id": "404886",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.08.25",
+        "Objeto social": "LA COMERCIALIZACION, DISTRIBUCION, IMPORTACION, EXPORTACION Y VENTA ONLINE Y OFFLINE DE PRODUCTOS COSMETICOS, DE HIGIENE PERSONAL, CUIDADO FACIAL Y CORPORAL, Y COMPLEMENTOS RELACIONADOS CON EL BIENESTAR Y LA BELLEZA, ETC",
+        "Domicilio": "AV MANUEL GIRONA NUM.30 P.SA PTA.2 (CASTELLDEFELS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    }
+]

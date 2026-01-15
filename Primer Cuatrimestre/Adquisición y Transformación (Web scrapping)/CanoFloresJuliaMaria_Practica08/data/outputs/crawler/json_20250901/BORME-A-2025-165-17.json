@@ -1,0 +1,39 @@
+[
+    {
+        "Nombre": "BELLCLAIRE CAPITAL SOCIEDAD LIMITADA.",
+        "Id": "390346",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "15.07.25",
+        "Objeto social": "La sociedad tiene por objeto principal: La investigación, desarrollo e innovación (I+D+i) en tecnologías avanzadas, incluyendo la ingeniería de plataformas cloud-native, automatización de infraestructuras, orquestación con Kubernetes, inteligencia artificial y procesamiento de datos a gran escala",
+        "Domicilio": "PASEO CATALUNYA, 18 17257 (TORROELLA DE MONTGRI)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "COLL D'AUS SOCIEDAD LIMITADA.",
+        "Id": "390348",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.08.25",
+        "Objeto social": "La explotación de granjas en régimen de integración, esto es, los servicios de engorde de ganado, básicamente porcino, por cuenta de terceros. Asimismo constituirá el objeto de la sociedad la explotación y comercialización de los productos obtenidos en las granjas de cría y engorde",
+        "Domicilio": "AVDA CONSTITUCIO, 1 1º B 17491 (PERALADA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "PROMSERNA BONCOP SL.",
+        "Id": "390352",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "GIRONA"
+    },
+    {
+        "Nombre": "IBERICA TRADING SOLUTIONS SOCIEDAD LIMITADA.",
+        "Id": "390353",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.08.25",
+        "Objeto social": "- Intermediación comercial. - Comercio de productos de alimentación. Promoción, alquiler e intermediación inmobiliaria. - Construcción, reforma y rehabilitación de inmuebles. - Restauración y hostelería. - Comercio y alquiler de elementos de transporte. - Servicios administrativos",
+        "Domicilio": "C/ CRISToFOL GROBER, 4 A- ENTRESUELO D 17001 (GIRONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GIRONA"
+    }
+]

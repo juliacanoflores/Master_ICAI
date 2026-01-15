@@ -1,0 +1,32 @@
+[
+    {
+        "Nombre": "MIECAV SL.",
+        "Id": "400838",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "7.08.25",
+        "Objeto social": "Montaje, instalación y mantenimiento de calefacción y aire acondicionado. Fabricación y venta de conductos y piezas de fibra de vidrio climaver",
+        "Domicilio": "PASEO SANDUA, 34 BAJO IZQ 31014 (PAMPLONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "NAVARRA"
+    },
+    {
+        "Nombre": "SYNERGY COST SL.",
+        "Id": "400845",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "Otras actividades de consultoría de gestión empresarial. Intermediarios del comercio de productos diversos",
+        "Domicilio": "C/ SAN BARTOLOME, 8 31395 (BARASOAIN)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "NAVARRA"
+    },
+    {
+        "Nombre": "GARCIA OPTICOS & AUDICION SL.",
+        "Id": "400847",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "Comercio al por menor de aparatos e instrumentos médicos, ortopédicos, ópticos y fotográficos",
+        "Domicilio": "C/ TAJADAS, 28 31591 (CORELLA)",
+        "Capital": "142.400,00 Euros",
+        "Provincia": "NAVARRA"
+    }
+]

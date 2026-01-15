@@ -1,0 +1,42 @@
+[
+    {
+        "Nombre": "SHILOA MOTORS SL.",
+        "Id": "424208",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "14.03.25",
+        "Objeto social": "Comercio al por menor y al por mayor de vehículos nuevos y de segunda mano. Comercio al por menor en establecimientos no especializados, con predominio en productos alimenticios, bebidas y tabaco",
+        "Domicilio": "CTRA TARANCON, 13 19100 (PASTRANA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GUADALAJARA"
+    },
+    {
+        "Nombre": "ALMA PASTRANA SL.",
+        "Id": "424209",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "14.03.25",
+        "Objeto social": "Comercio al por menor de combustible para la automoción en establecimientos especializados. Comercio al por menor en establecimientos no especializados, con predominio en productos alimenticios, bebidas y tabacos",
+        "Domicilio": "CTRA TARANCON, 13 19100 (PASTRANA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "GUADALAJARA"
+    },
+    {
+        "Nombre": "CONSULTING NUEVO AZUQUECA SL.",
+        "Id": "424213",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.09.25",
+        "Objeto social": "Gestionar encargos de venta y alquiler inmobiliario, así como la intermediación en el sector inmobiliario. La tramitación, promoción, informe y asesoramientos a través de profesionales facultados legalmente para ello, sobre asuntos relativos a todo tipo de operaciones inmobiliarias",
+        "Domicilio": "AVDA TORRELAGUNA, 17-LOCAL 19200 (AZUQUECA DE HENARES)",
+        "Capital": "16.000,00 Euros",
+        "Provincia": "GUADALAJARA"
+    },
+    {
+        "Nombre": "TREBRIL SOCIEDAD LIMITADA.",
+        "Id": "424214",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "17.09.25",
+        "Objeto social": "Comercio al por menor de flores, plantas, fertilizantes, animales de compañía y alimentos para estos",
+        "Domicilio": "ARGENTINA, 1 1º C 19005 (GUADALAJARA)",
+        "Capital": "1.000,00 Euros",
+        "Provincia": "GUADALAJARA"
+    }
+]

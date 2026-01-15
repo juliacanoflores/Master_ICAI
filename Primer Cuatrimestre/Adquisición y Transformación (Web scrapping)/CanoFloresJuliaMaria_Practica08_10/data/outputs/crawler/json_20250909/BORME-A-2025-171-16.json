@@ -1,0 +1,39 @@
+[
+    {
+        "Nombre": "ROMA 1013 SOCIEDAD LIMITADA.",
+        "Id": "399917",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "17.07.25",
+        "Objeto social": "Actividades de intermediación de energía Eléctrica y gas natural",
+        "Domicilio": "C/ DON VICTORIANO GONZALEZ NAVARRO, 42 16220 (QUINTANAR DEL REY)",
+        "Capital": "3.001,00 Euros",
+        "Provincia": "CUENCA"
+    },
+    {
+        "Nombre": "NAVARROS'TRUCK SOCIEDAD LIMITADA.",
+        "Id": "399920",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "CUENCA"
+    },
+    {
+        "Nombre": "FORESTALES CUENCA JPAC SL.",
+        "Id": "399921",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "20.06.25",
+        "Objeto social": "Servicios de apoyo a la silvicultura. Realización de servicios forestales. Cualquier actividad relacionada con la construcción y obra civil, agricultura y hostelería en general",
+        "Domicilio": "C/ CASTILLEJO, 12 16316 (VALDEMORO-SIERRA)",
+        "Capital": "3.200,00 Euros",
+        "Provincia": "CUENCA"
+    },
+    {
+        "Nombre": "JD APARTMENT MANAGEMENT SOCIEDAD LIMITADA.",
+        "Id": "399925",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.07.25",
+        "Objeto social": "La promoción y construcción de edificaciones de cualquier naturaleza y cuantas operaciones estén relacionadas con ello, como la adquisición de fincas rusticas y urbanas, su urbanización, parcelación, uso arrendamiento-no financiero y venta",
+        "Domicilio": "POLIG FUENTE DE LOS ARRIEROS-PARCELA 2 16260 (MINGLANILLA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "CUENCA"
+    }
+]

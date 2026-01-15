@@ -1,0 +1,39 @@
+[
+    {
+        "Nombre": "QUALITAE GESTION INTEGRAL SL.",
+        "Id": "421188",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "CNAE 7020.Prestación de servicios de consultoría,asesoramiento,gestión administrativa de ayudas públicas, subvenciones, incentivosfiscales,cualesquiera otros programas definanciación pública o privada.Elaboración,tramitación,seguimiento de expedientes",
+        "Domicilio": "C/ RONDA BUENAVISTA, 55- MODULO 3, PLANTA 1, DESPAC (TOLEDO)",
+        "Capital": "100,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "TRANCER LOGISTIC SL.",
+        "Id": "421198",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "11.07.25",
+        "Objeto social": "CNAE 4941. Transportes de mercancías propias y ajenas. Intermediación comercial. Distribución y comercialización de bienes o equipos industriales. Explotación de fincas. Producción y venta de energía eléctrica. Compraventa de fincas rústicas y su aprovechamiento. Y otras",
+        "Domicilio": "C/ CASTILLO, 65-C.P. 45400. 45400 (MORA)",
+        "Capital": "24.000,00 Euros",
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "VIMAR HIDROCARBUROS SL.",
+        "Id": "421199",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "TOLEDO"
+    },
+    {
+        "Nombre": "TOGETHER MARKET SL.",
+        "Id": "421201",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.10.25",
+        "Objeto social": "CNAE4711.Comercio al no especializado con predominio de productos alimenticios, bebidas y tabaco. Otro comercio al por menor no especializado. Puestos de comidas. Comercio al por menor de productos de cosmética e higiene. Comercio al por mayor, no especializado, de productos alimenticios, bebidas",
+        "Domicilio": "C/ FRANCISCO DE GOYA, 23-C.P. 45223 45223 (SESEÑA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "TOLEDO"
+    }
+]

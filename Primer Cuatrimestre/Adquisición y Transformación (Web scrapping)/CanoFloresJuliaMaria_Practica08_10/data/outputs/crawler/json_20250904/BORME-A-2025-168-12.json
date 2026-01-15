@@ -1,0 +1,39 @@
+[
+    {
+        "Nombre": "BROKESOL SOCIEDAD LIMITADA.",
+        "Id": "395086",
+        "Acto legal": "Extinción",
+        "Disolución": "Voluntaria",
+        "Provincia": "CASTELLÓN/CASTELLÓ"
+    },
+    {
+        "Nombre": "RUCOVEN & ESP SL.",
+        "Id": "395096",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "7.08.25",
+        "Objeto social": "La construcción de edificios y todo tipo de instalaciones en obras de construcción. -La promoción inmobiliaria. -Servicios de apoyo a la agricultura",
+        "Domicilio": "C/ BARRACAS 4 (CASTELLON DE LA PLANA)",
+        "Capital": "20.000,00 Euros",
+        "Provincia": "CASTELLÓN/CASTELLÓ"
+    },
+    {
+        "Nombre": "WEBERITA COFFEE SOCIEDAD LIMITADA.",
+        "Id": "395103",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "19.08.25",
+        "Objeto social": "a) Restaurantes. b) Servicios de catering y otros servicios de comidas",
+        "Domicilio": "C/ PEREZ GALDOS 3 (CASTELLON DE LA PLANA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "CASTELLÓN/CASTELLÓ"
+    },
+    {
+        "Nombre": "VINA BEACH SOCIEDAD LIMITADA.",
+        "Id": "395109",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "27.08.25",
+        "Objeto social": "Servicios de intermediación para actividades inmobiliarias",
+        "Domicilio": "CALLE MAJOR Número11 (VINAROS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "CASTELLÓN/CASTELLÓ"
+    }
+]

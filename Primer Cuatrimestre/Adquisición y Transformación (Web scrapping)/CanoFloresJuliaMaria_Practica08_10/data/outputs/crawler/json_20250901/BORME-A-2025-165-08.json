@@ -1,0 +1,620 @@
+[
+    {
+        "Nombre": "ALL IN TRADING S.L.",
+        "Id": "389971",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4643 / COMERCIO AL POR MAYOR DE APARATOS ELECTRODOMESTICOS. OTRAS ACTIVIDADES: 4781 / COMERCIO AL POR MENOR DE VEHICULOS DE MOTOR",
+        "Domicilio": "CL PENEDIDES NUM.3 PTA.L1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ADLISC MEDICAL SPAIN S.L.",
+        "Id": "389972",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "14.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 3250 / FABRICACION DE INSTRUMENTOS Y SUMINISTROS MEDICOS Y ODONTOLOGICOS",
+        "Domicilio": "CL ESPORT NUM.5 (SANT ANDREU DE LA BARCA)",
+        "Capital": "450.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SOFTINF BCN S.L.",
+        "Id": "389973",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6210 / ACTIVIDADES DE PROGRAMACION INFORMATICA. OTRAS ACTIVIDADES: 6220 / ACTIVIDADES DE CONSULTORIA INFORMATICA Y GESTION DE INSTALACIONES INFORMATICAS. 6290 / OTROS SERVICIOS ETC",
+        "Domicilio": "RD GENERAL MITRE NUM.148 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ROGAR 1999 S.L.",
+        "Id": "389974",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 5611 / RESTAURANTES",
+        "Domicilio": "PZ SANTA EULALIA NUM.15 P.0 PTA.LC (BARCELONA)",
+        "Capital": "27.052,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SERVINF BARCELONA S.L.",
+        "Id": "389975",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4740 / COMERCIO AL POR MENOR DE EQUIPOS PARA LAS TECNOLOGIAS DE LA INFORMACION Y LAS COMUNICACIONES.OTRAS ACTIVIDADES: 4321 / INSTALACIONES ELECTRICAS.9510 / REPARACION Y MANTENIMIENTO DE ORDENADORES ETC",
+        "Domicilio": "RD GENERAL MITRE NUM.148 P.0 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TODO REFORMAS 2025 S.L.",
+        "Id": "389976",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4101 / CONSTRUCCION DE EDIFICIOS RESIDENCIALES. OTRAS ACTIVIDADES: 9621 / PELUQUERIAS Y BARBERIAS. 5611 / RESTAURANTES. 5630 / SERVICIOS DE BEBIDAS",
+        "Domicilio": "CL DOCTOR ARUS BL.LC NUM.12 PTA.04 (CORNELLA DE LLOBREGAT)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "RAIZ PROMOTORA BCN S.L.",
+        "Id": "389977",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6812 / PROMOCION INMOBILIARIA",
+        "Domicilio": "CL PALENCIA NUM.10 P.0 PTA.2 (BARCELONA)",
+        "Capital": "300.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "JOLUDI ALIMENTACION S.L.",
+        "Id": "389979",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4638 / COMERCIO AL POR MAYOR DE OTROS ALIMENTOS",
+        "Domicilio": "CR CARMEL NUM.98 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "DIAPER ALIMENTACION S.L.",
+        "Id": "389980",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.08.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 4638 / COMERCIO AL POR MAYOR DE OTROS ALIMENTOS",
+        "Domicilio": "CR DEL CARMEL NUM.98 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "OBAG INTERNACIONAL S.L.",
+        "Id": "389981",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.10.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 6811 / COMPRAVENTA DE BIENES INMOBILIARIOS POR CUENTA PROPIA. OTRAS ACTIVIDADES: 0150 / PRODUCCION AGRICOLA COMBINADA CON LA PRODUCCION GANADERA. 0121 / CULTIVO DE LA VID. ETC",
+        "Domicilio": "PEDRO NUM.16 P.5 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TRANSLOGISTIC GROUP S.L.",
+        "Id": "389982",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.09.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: 5611 / RESTAURANTES. OTRAS ACTIVIDADES: 4941 / TRANSPORTE DE MERCANCIAS POR CARRETERA. 4102 / CONSTRUCCION DE EDIFICIOS NO RESIDENCIALES. 4101 / CONSTRUCCION DE EDIFICIOS RESIDENCIALES",
+        "Domicilio": "AV CONSTITUCIO NUM.292 (CASTELLDEFELS)",
+        "Capital": "4.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TECMOBAGES SL.",
+        "Id": "389996",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MASIA CAN CAMPS S.L.",
+        "Id": "390017",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "17.07.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: CNAE 5510 HOTELES Y ALOJAMIENTOS SIMILARES. OTRAS ACTIVIDADES: RESTAURANTES Y PUESTOS DE COMIDA.ESTABLECIMIENTO DE BEBIDA. ALOJAMIENTOS TURISTICOS Y OTROS ALOJAMIENTOS DE CORTA ESTANCIA, ETC",
+        "Domicilio": "CL CAN CAMPS S/N (OLIVELLA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BINIGOTIC S.L.",
+        "Id": "390018",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "LA EXPLOTACION DEL NEGOCIO DE RESTAURACION EN GENERAL, BIEN MEDIANTE LA EXPLOTACION DIRECTA DE RESTAURANTES, BARES, CAFETERIAS, BIEN MEDIANTE LA ELABORACION DE PLATOS PRECOCINADOS O TOTALMENTE COCINADOS, ETC",
+        "Domicilio": "PZ REIAL NUM.3 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "OMNIWALLET S.L.",
+        "Id": "390019",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "13.06.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: ACTIVIDADES DE PROGRAMACION INFORMATICA",
+        "Domicilio": "CL TAMARIT NUM. 99 LOCAL 1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ESFERA STARS S.L.",
+        "Id": "390020",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "10.07.25",
+        "Objeto social": "PRESTACION DE SERVICIOS DE GESTION DE INSTALACIONES DEPORTIVAS. PROMOCION, CONSTRUCCION, COMPRAVENTA Y ALQUILER DE TODO TIPO DE BIENES INMUEBLES, INCLUYENDO PISOS, CASAS, LOCALES, NAVES, TERRENOS, FINCAS, ETC",
+        "Domicilio": "CL DOCTOR MOLINS 5, LOCAL A (OLESA DE BONESVALLS)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "EB DESARROLLOS SL.",
+        "Id": "390032",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "KASSAR LUXURY RENTALS S.L.",
+        "Id": "390038",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "29.07.25",
+        "Objeto social": "COMPRA VENTA, ARRENDAMIENTO DE TODA CLASE DE VEHICULOS AUTOMOVILES, MOTOCICLETAS, BICICLETAS, PATINETES Y MEDIOS DE TRANSPORTE ANALOGOS A ESTOS, EMBARCACIONES CON O SIN MOTOR, MAQUINARIA DE TODO TIPO ETC",
+        "Domicilio": "CL ARIBAU, NUM. 161, LOCAL (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ATLAS CORPORATION PATRIMONIAL SL.",
+        "Id": "390039",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "PRAIAS MEGAPOLIS S.A.",
+        "Id": "390040",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MAGIC MANTENIMENTS S.L.",
+        "Id": "390052",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "LA PRESTACION DE SERVICIOS DE MANTENIMIENTO, INSTALACION, REPARACION Y SUPERVISION TECNICA, CON O SIN SUBMINISTRAMIENTO DE MATERIALES, EN LAS SIGUIENTES AREAS: INSTALACIONES ELECTRICAS DE BAJA Y MEDIA TENSION. ETC",
+        "Domicilio": "CL ENSIJA NUM.76 (SANT FRUITOS DE BAGES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MIVI OSONA VIC S.L.",
+        "Id": "390056",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "LA INTERMEDIACION Y PUESTA EN COMUN DE MEDIOS EN LA PRESTACION DE SERVICIOS MEDICOS, SANITARIOS, DE REHABILITACION Y FISIOTERAPIA, SIEMPRE EN REGIMEN DE INTERMEDIACION ENTRE EL CLIENTE Y EL PROFESIONAL, ETC",
+        "Domicilio": "CL TUSET, NUM. 23-25 P.6 PTA.8 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BASOL 4952 S.L.",
+        "Id": "390058",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "24.07.25",
+        "Objeto social": "ADQUISICION, TENENCIA, ADMINISTRACION DE CUALQUIER FORMA DE ACCIONES, PARTICIPACIONES O VALRES EN EL CAPITAL DE OTRAS SOCIEDADES. PRESTACION DE SERVICIOS DE ADMINISTRACION, COORDINACION, DE RECURSOS DE SOCIEDADES, ETC",
+        "Domicilio": "CL MAJOR DE SARRIA NUM.159 P.BA (BARCELONA)",
+        "Capital": "860.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "LINSLLARS S.L.",
+        "Id": "390064",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "DUAL TRACKED SPAIN SL.",
+        "Id": "390065",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CANELA EN RAMA ESTETIC CENTER S.L.",
+        "Id": "390067",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SOLO BRASA MATARO S.L.",
+        "Id": "390071",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "LA EXPLOTACION DE TODO TIPO DE ESTABLECIMIENTOS DEL RAMO DE LA HOSTELERIA, HOTELES, HOSTALES, DISCOTECAS, RESTAURANTES, BARES , CON O SIN MUSICA, CAFETERIAS, HELADERIAS, PIZZERIAS, SALONES RECREATIVOS, ETC",
+        "Domicilio": "CL LLAUDER NUM.99 (MATARO)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "VITAMINE EVENTS SL.",
+        "Id": "390075",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SOLARS I MASIES CANTONI SL.",
+        "Id": "390076",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "AMBOTO DIGITAL PROJECTS SL.",
+        "Id": "390077",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MARJUNIOR 2005 S.L.",
+        "Id": "390081",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.07.25",
+        "Objeto social": "LA CONSTITUCION, PARTICIPACION POR SI MISMA O DE FORMA INDIRECTA EN LA GESTION Y CONTROL DE OTRAS EMPRESAS Y SOCIEDADES, ASI COMO LA ADQUISICION, TENENCIA, GESTION DE PARTICIPACIONES, ADMINISTRACION, EXPLOTACION, ETC",
+        "Domicilio": "CL BORI I FONTESTA NUM.11 P.2 PTA.2 (BARCELONA)",
+        "Capital": "2.298.602,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CARPINTERIA DE ALUMINIO Y PVC CAT S.L.",
+        "Id": "390082",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "FABRICACION, COLOCACION, REPARACION Y MANTENIMIENTO DE CARPINTERIA, VENTANAS,PUERTAS, CERRAMIENTOS Y CUALQUIER TIPO DE ESTRUCTURAS EN ALUMINIO",
+        "Domicilio": "CL CALDERS NUM.21 (SABADELL)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "MANTENER C & D DEVELOPMENTS S.L.",
+        "Id": "390084",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.08.25",
+        "Objeto social": "LA EXPLOTACION DE SERVICIOS HOTELEROS, HOSTELEROS, DISCOTECAS Y OTROS RELACIONADOS CON LA RESTAURACION GASTRONOMICA Y LOS ESPECTACULOS PUBLICOS CNAE 5611 RESTAURANTES. LA PRESTACION DE SERVICIOS DE CATERING A PARTICULARES,ETC",
+        "Domicilio": "CL MUNTANER NUM. 51 LOCAL 2 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "LIBERTY ILE BCN S.L.",
+        "Id": "390087",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "LA REALIZACION DE LA ACTIVIDAD DE ORGANIZACION DE EVENTOS, CONVENCIONES Y FERIAS EN SU MAS AMPLIO SENTIDO",
+        "Domicilio": "PS VALLDAURA, 276, LOCAL 6 (BARCELONA)",
+        "Capital": "300,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CT STRATEGIC PARTNERS S.L.",
+        "Id": "390092",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "22.08.25",
+        "Objeto social": "LA FORMACION Y ENSEÑANZA PARA PROFESIONALES CONTINUA, NO PERTENECIENTES A LOS SISTEMAS ORDINARIOS DE ENSEÑANZA. ACTIVIDAD PRINCIPAL CNAE 8559. LA CONSULTORIA EN GESTION EMPRESARIAL CNAE 7022",
+        "Domicilio": "CL CASP NUM.50 P.EN PTA.4 (BARCELONA)",
+        "Capital": "120.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ZQXJ GRUPO CULTURAL Y GASTRONOMICO S.L.",
+        "Id": "390124",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "8.07.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: CNAE 5611 - RESTAURANTES. RESTO DE ACTIVIDADES: 5612 - PUESTOS DE COMIDAS. 5620 - SERVICIOS DE CATERING U OTROS SERVICIOS DE COMIDA. 5621 - SERVICIOS OCASIONALES DE CATERING. 5622 - ETC",
+        "Domicilio": "CL FRANCESC MACIA NUM.49 P.2 PTA.3 (SANT JOAN DESPI)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "PROMOVIC SL.",
+        "Id": "390130",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "EUROMACHINERY TEXTILE S.L.",
+        "Id": "390132",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ARTINAVA MARTORELL SL.",
+        "Id": "390133",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "RORAIMA CONSULTING S.L.",
+        "Id": "390135",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "XAMBEL IBERICA SL.",
+        "Id": "390137",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "RYVAL SOLUTIONS SPAIN S.L.",
+        "Id": "390138",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.08.25",
+        "Objeto social": "EL DISEÑO, DESARROLLO, EXPLOTACION, MANTENIMIENTO Y COMERCIALIZACION DE PROGRAMAS Y SOLUCIONES TECNOLOGICAS, PROPIAS O DE TERCEROS, TANTO EN ENTORNOS LOCALES (ON-PREMISE) COMO EN MODALIDADES SAAS, ETC",
+        "Domicilio": "AV SANT SEBASTIA, NUMERO 53 (LES BRUCARDES) (SANT FRUITOS DE BAGES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "INTERIORES DE OFICINAS FERNAC S.L.",
+        "Id": "390139",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "5.08.25",
+        "Objeto social": "LA PROMOCION, ADQUISICION, TRANSMISION, ENAJENACION, DIVISION Y PARCELACION DE TODA CLASE DE INMUEBLES, TERRENOS Y FINCAS RUSTICAS Y URBANAS, ASI COMO LA CONSTRUCCION Y ARRIENDO DE TALES BIENES, ETC",
+        "Domicilio": "AV CATALUNYA NUM.47 P.1 PTA.2 (CERDANYOLA DEL VALLES)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ARIMA BAT S.L.",
+        "Id": "390140",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "10.07.25",
+        "Objeto social": "LA CONSTRUCCION, COMPRAVENTA, PERMUTA, PROMOCION, ARRENDAMIENTO (CON EXCEPCION DEL DE CARACTER FINANCIERO), SUBARRIENDO Y/O EXPLOTACION DIRECTA O INDIRECTA DE VIVIENDAS, SOLARES, LOCALES INDUSTRIALES, ETC",
+        "Domicilio": "CL ALCOI NUM.6 P.1 (TERRASSA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ERRE Q ERRE ARQUITECTURA S.L.",
+        "Id": "390141",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "25.07.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL: CODIGO CNAE 7111: SERVICIOS TECNICOS DE ARQUITECTURA, EN REGIMEN DE INTERMEDIACION. ACTIVIDADES COMPLEMENTARIAS: DESPACHO DE ARQUITECTURA, SERVICIOS TECNICOS DE ARQUITECTURA, ETC",
+        "Domicilio": "CL LLANCA NUM.1 (GAVA)",
+        "Capital": "15.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CONTRAST RECHARGE S.L.",
+        "Id": "390142",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "30.07.25",
+        "Objeto social": "LA GESTION, EXPLOTACION Y DESARROLLO DE CENTROS DE BIENESTAR INTEGRAL, INCLUYENDO SAUNAS, BAÑOS, BAÑOS DE FRIO, HIDROTERAPIA, TERAPIAS NATURALES, RESPIRACION CONSCIENTE, COACHING, MEDITACION, ETC",
+        "Domicilio": "CL ARAGO NUM.390 P.SA PTA.3 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BROOKGROVE S.L.",
+        "Id": "390143",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "LA ADQUISICION, TENENCIA, DISFRUTE, GESTION, CESION, ADMINISTRACION Y ENAJENACION DE VALORES MOBILIARIOS, ACCIONES, PARTICIPACIONES SOCIALES Y CUALESQUIERA OTROS TITULOS QUE CONCEDAN UAN PARTICIPACION EN EL CAPITAL, ETC",
+        "Domicilio": "PS DE L'ORQUIDIA NUM.20 (SANT CUGAT DEL VALLES)",
+        "Capital": "10.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ABAD STRATEGIC HOLDINGS S.L.",
+        "Id": "390146",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.08.25",
+        "Objeto social": "LA COMPRAVENTA, ADQUISICION, TENENCIA Y ENAJENACION DE VALORES MOBILIARIOS Y DE PARTICIPACIONES SOCIALES O ACCIONES EN EL CAPITAL SOCIAL DE CUALQUIER TIPO DE SOCIEDADES, ETC",
+        "Domicilio": "PZ ONZE DE SETEMBRE NUM.13 P.1 (GRANOLLERS)",
+        "Capital": "191.265,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BISMILLAH DONER KEBAB S.L.",
+        "Id": "390148",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "LA ACTIVIDAD PRIPIA DE UN RESTAURANTE EN TODAS SUS VERTIENTES, ASI COMO ELABORACION DE COMIDAS PREPARADAS PARA LLEVAR O SERVIR A DOMICILIO. CNAE ACTIVIDAD PRINCIPAL 5611",
+        "Domicilio": "AV DE SANT IDELFONS, 8, LOCAL 3 Num. ESC. P. PTA. (CORNELLA DE LLOBREGAT)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ASSELLOB LEGAL ADVISORS S.L.",
+        "Id": "390152",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "30.04.25",
+        "Objeto social": "ACTIVIDADES DE CONTABILIDAD, TENEDURIA DE LIBROS, AUDITORIA Y ASESORIA FISCAL CNAE 6920",
+        "Domicilio": "AV PAU PICASSO 46-48, LOCAL (CORNELLA DE LLOBREGAT)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SNLA HORIZON REAL ESTATE S.L.",
+        "Id": "390155",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "7.07.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL 6812/ PROMOCION INMOBILIARIA",
+        "Domicilio": "CL MATILDE DIEZ NUM.5 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "OLMEGES SLP.",
+        "Id": "390156",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TRANSMAMUT S.L.",
+        "Id": "390169",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "EL TRANSPORTE DE CUALQUIER CLASE DE MERCANCIAS POR CARRETERA, INCLUYENDO LAS ACTIVIDADES LOGISTICA Y ALMACENAJE, TANTO NACIONALES COMO INTERNACIONALES, EN TODA CLASE DE VEHICULOS PROPIOS O AJENOS, ETC",
+        "Domicilio": "CL CAMI DEL MIG NUM.7 P.1 PTA.2 (BIGUES I RIELLS)",
+        "Capital": "45.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "VIVIENDAS GARRAF S.L.",
+        "Id": "390172",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "TRESGE BACK OFFICE SERVICES S.L.",
+        "Id": "390173",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "1.08.25",
+        "Objeto social": "EL DESARROLLO DE ACTIVIDADES ADMINISTRATIVAS AUXILIARES A LOS SERVICIOS FINANCIEROS PRESTADOS POR TERCERAS ENTIDADES.CODIGO Y DESCRIPCION DE LA C.N.A.E.: 66.19 OTRAS ACTIVIDADES AUXILIARES A LOS SERVICIOS FINANCIEROS, ETC",
+        "Domicilio": "AV DIAGONAL NUM.612 P.3 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "STERLING ARCHER ADVISORY S.L.",
+        "Id": "390176",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "15.07.25",
+        "Objeto social": "ACTIVIDAD PRINCIPAL 7020 CONSULTORIA DE GESTION EMPRESARIAL",
+        "Domicilio": "CL BAILEN NUM.20 P.1 PTA.1 (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "NEWTAULET CORPORACION S.L.",
+        "Id": "390178",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "WE ARE WATER SOLUTIONS S.L.",
+        "Id": "390179",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "6.08.25",
+        "Objeto social": "LA CAPTACION, POTABILIZACION Y DISTRIBUCION DE AGUA. COMERCIO AL POR MENOR DE MATERIAL Y APARATOS ELECTRICOS, ELECTRONICOS, ELECTRODOMESTICOS Y OTROS APARATOS DE USO DOMESTICO, ETC",
+        "Domicilio": "CL TORRENT D'EN MATEU 33 CASA D (TEIA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "PILIMORLI S.L.",
+        "Id": "390182",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "DIAMANTS DLP S.L.",
+        "Id": "390185",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BLUE ALFA S.L.",
+        "Id": "390189",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "ECONSULTING FRANVALLES ASSESSORS SLP.",
+        "Id": "390193",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "PROYECTOS E INSTALACIONES BIOCLIMA SL.",
+        "Id": "390195",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "SERVI PLAST INSTAL.LACIONS SL.",
+        "Id": "390196",
+        "Acto legal": "Extinción",
+        "Disolución": null,
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "VILNOVA 2025 S.L.",
+        "Id": "390199",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "29.07.25",
+        "Objeto social": "INTERMEDIARIOS DE COMERCIO EN GENERAL. COMERCIO AL POR MAYOR Y MENOR DE PRODUCTOS DIVERSOS. DISTRIBUCION Y VENTA DE OBJETOS DE ALUMINIO Y PLASTICO",
+        "Domicilio": "CL CAMI RAL NUM.22 (MATARO)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CASASOLA BARBANCHO S.L.",
+        "Id": "390201",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "4.04.25",
+        "Objeto social": "COMERCIO MINORISTA DE PRODUCTOS PARA LA ALIMENTACION EN GENERAL, EJERCITADO EN NOMBRE Y POR CUENTA PROPIA, O EN NOMBRE PROPIO Y/O POR CUENTA AJENA, EN REGIMEN DE FRANQUICIA, O CUALQUIER OTRA COLABORACION COMERCIAL,ETC",
+        "Domicilio": "CL MOSSEN JACINT VERDAGUER NUM.35 ESC.1 P.3 PTA.1 (SANTA COLOMA DE GRAMANET)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "DISEÑO Y REFORMA HOTELS S.L.",
+        "Id": "390204",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "18.07.25",
+        "Objeto social": "EDIFICACION Y OBRA CIVIL, CONSTRUCCION COMPLETA, CONSERVACION Y REPARACION, INSTALACION Y MANTENIMIENTO DE EDIFICACIONES, REFORMA INTEGRAL DE EDIFICIOS, VIVIENDAS",
+        "Domicilio": "CL ROCAFORT NUM.87 (SABADELL)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "BOHODOT 2012 S.L.",
+        "Id": "390208",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "31.07.25",
+        "Objeto social": "LA ADQUISICION, SUSCRIPCION, TENENCIA, PERMUTA, VENTA, CESION, INVERSION, DISFRUTE, ADMINISTRACION, GESTION Y NEGOCIACION EN GENERAL, COMO SOCIEDAD HOLDING, DE TODA CLASE DE VALORES MOBILIARIOS, ETC",
+        "Domicilio": "PZ DEL VAPOR P.13 PTA.B (BADALONA)",
+        "Capital": "525.632,00 Euros",
+        "Provincia": "BARCELONA"
+    },
+    {
+        "Nombre": "CSG COR3 S.L.",
+        "Id": "390209",
+        "Acto legal": "Constitución",
+        "Comienzo de operaciones": "28.07.25",
+        "Objeto social": "LA ACTIVIDAD DE EXPLOTACION DE GIMNASIOS Y CUALQUIER OTRO LOCAL APTO PARA DESARROLLAR ACTIVIDADES DEPORTIVAS, DE OCIO Y DE ENTRETENIMIENTO TALES COMO POLIDEPORTIVOS, CLUBES DE RECREO Y CENTROS DE OCIO, ETC",
+        "Domicilio": "CL NAPOLES NUM.10 P.EN (BARCELONA)",
+        "Capital": "3.000,00 Euros",
+        "Provincia": "BARCELONA"
+    }
+]
